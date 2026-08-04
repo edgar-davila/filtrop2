@@ -1,0 +1,4157 @@
+#######################################################
+### Generated with poe2filter.com
+#######################################################
+
+#######################################################
+### General Partial Rules
+#######################################################
+
+#######################################################
+### Cosmetic & Custom Rules
+#######################################################
+
+#######################################################
+### Uniques & Chance Bases Rules
+#######################################################
+
+Show # Excellent Uniques (uniques-excellent)
+  Rarity == Unique
+  BaseType == "Incense Relic" "Diamond" "Sacrificial Regalia" "Time-Lost Diamond" "Unset Ring" "Ultimate Life Flask" "Golden Charm" "Shrine Sceptre" "Ornate Gauntlets" "Vase Relic" "Moulded Mitts" "Timeless Jewel" "Tribal Mask" "Ruby" "Sacred Focus" "Wyrm Quarterstaff" "Utility Belt" "Grand Manchettes" "Scalper's Jacket" "Irradiated Tablet" "Grand Regalia" "Ring" "Altar Robe" "Abyss Tablet" "Primed Quiver" "Armoured Cap" "Lattice Sandals" "Vaal Cuirass" "Armoured Vest" "Ultimate Mana Flask" "Torment Club" "Conqueror Plate" "Pyrophyte Staff" "Layered Gauntlets" "Viper Cap" "Fine Belt" "Ritual Tablet" "Ashbark Talisman" "Gargantuan Mana Flask" "Shrouded Vest" "Long Belt" "Spiritbone Crown"
+  PlayEffect Brown
+  MinimapIcon 1 Brown Kite
+  SetTextColor 53 30 14 255
+  SetBackgroundColor 175 96 37 240
+  SetBorderColor 53 30 14 255
+  SetFontSize 37
+  PlayAlertSound 6 300
+
+Show # Good Uniques (uniques-good)
+  Rarity == Unique
+  BaseType == "Siphoning Wand" "Pronged Spear" "Reflecting Staff" "Heavy Crown" "Vermeil Circlet" "Stone Charm" "Fine Bracers" "Garment" "Champion Cuirass" "Permafrost Staff" "Jingling Crest Shield" "Covert Hood" "Gauze Wraps" "Aged Cuffs" "Silver Charm" "Feathered Sandals" "Broadhead Quiver" "Antler Focus" "Furtive Wraps" "Prismatic Ring" "Array Buckler" "Giant Maul" "Woven Focus" "Sectioned Bracers" "Heavy Bow" "Thawing Charm" "Ornate Belt" "Winged Spear" "Helix Spear" "Crucible Tower Shield" "Ravenous Staff" "Utility Wraps" "Trimmed Greaves" "Spiked Club" "Fanatic Bow" "Fur Plate" "Havoc Raiment" "Iron Crown" "Composite Bow" "Amethyst Charm" "Tattered Robe" "Felt Cap" "Rope Cuffs" "Magus Tiara" "Death Mask" "Crumbling Maul" "Smuggler Coat" "Marabout Garb" "Enlightened Robe" "Decorated Helm" "Desolate Crossbow" "Spired Greathelm" "Martyr Crown" "Wrapped Sandals" "Crude Bow" "Dousing Charm" "Plate Belt" "Oak Greathammer" "Embroidered Gloves" "Totemic Greatclub" "Execratus Hammer" "Hunting Shoes" "Intricate Crest Shield" "Corvus Mantle" "Barbed Spear" "Jade Tiara" "Grand Visage" "Heroic Armour" "Coffer Relic" "Effigial Tower Shield"
+  PlayEffect Brown
+  MinimapIcon 1 Brown Kite
+  SetTextColor 53 30 14 255
+  SetBackgroundColor 175 96 37 240
+  SetBorderColor 53 30 14 255
+  SetFontSize 37
+  PlayAlertSound 2 200
+
+Show # Vaal Mod Uniques (uniques-vaal-mod)
+  Rarity == Unique
+  HasVaalUniqueMod True
+  PlayEffect Purple
+  MinimapIcon 2 Purple Kite
+
+Show # Vaal Uniques (uniques-vaal)
+  Rarity == Unique
+  IsVaalUnique True
+  PlayEffect Red
+  MinimapIcon 2 Red Kite
+
+Show # Potential Uniques (uniques-potential)
+  Rarity == Unique
+  BaseType == "Silk Robe" "Wide Belt" "Heavy Belt" "Jade Amulet" "Stellar Amulet" "Gold Ring" "Lazuli Ring" "Hewn Mask" "Amethyst Ring" "Sapphire Ring" "Pearl Ring" "Bloodstone Amulet" "Solar Amulet" "Overseer Tablet" "Topaz Ring" "Gold Amulet" "Amber Amulet" "Blacksteel Tower Shield" "Crimson Amulet" "Heraldric Tower Shield" "Staunching Charm" "Forked Spear" "Antidote Charm" "Sapphire Charm" "Laced Boots" "Cultist Crown" "Titan Mitts" "Crescent Targe" "Ringmail Gauntlets" "Ruby Charm" "Vaal Tower Shield" "Maraketh Cuirass" "Topaz Charm"
+  PlayEffect Brown
+  MinimapIcon 2 Brown Kite
+
+Show # Restricted Uniques (uniques-restricted)
+  Rarity == Unique
+  BaseType == "Linen Wraps" "Chain Tiara" "Explorer Armour" "Omen Crest Shield"
+  PlayEffect Brown
+  MinimapIcon 2 Brown Kite
+
+Show # Exceptional 2-Socketed Uniques (uniques-exceptional)
+  Rarity == Unique
+  Sockets >= 3
+  Class == "Bows" "Crossbows" "Quarterstaves" "Talismans" "Staves" "Two Hand Maces" "Body Armours"
+  PlayEffect Brown
+  MinimapIcon 2 Brown Kite
+
+Show # Exceptional 1-Socketed Uniques (uniques-exceptional)
+  Rarity == Unique
+  Sockets >= 2
+  Class == "Foci" "One Hand Maces" "Sceptres" "Spears" "Wands" "Helmets" "Gloves" "Boots" "Shields" "Bucklers"
+  PlayEffect Brown
+  MinimapIcon 2 Brown Kite
+
+Show # Exceptional Quality Uniques (uniques-exceptional)
+  Rarity == Unique
+  Quality >= 21
+  PlayEffect Brown
+  MinimapIcon 2 Brown Kite
+
+Show # Small Disenchant Uniques (uniques-small)
+  Rarity == Unique
+  Height == 1
+  PlayEffect White
+  MinimapIcon 2 White Circle
+
+Show # Other Uniques (uniques-other)
+  Rarity == Unique
+  BaseType == "Burnished Gauntlets" "Iron Ring" "Fierce Greathelm" "Iron Buckler" "Assassin Garb" "Gilded Vestments" "Mail Belt" "Dualstring Bow" "Scale Mail" "Pilgrim Vestments" "Brimmed Helm" "Velvet Cap" "Rusted Greathelm" "Ancestral Mail" "Straw Sandals" "Face Mask" "Feathered Tiara" "Crescent Quarterstaff" "Rawhide Belt" "Pelage Targe" "Toxic Quiver" "Pauascale Gloves" "Suede Bracers" "Knight Armour" "Shortbow" "Covered Sabatons" "Votive Raiment" "Grounding Charm" "Chiming Staff" "Vicious Talisman" "Emerald Ring" "Riveted Mitts" "Plated Vestments" "Breach Tablet" "Grand Cuisses" "Blazon Crest Shield" "Changeling Talisman" "Voodoo Focus" "Hermit Garb" "Hardwood Targe" "Pathfinder Coat" "Closed Helm" "Veiled Mask" "Gold Circlet" "Cinched Boots" "Velour Shoes" "Visceral Quiver" "Double Belt" "Stone Greaves" "Feathered Robe" "Wrapped Greathelm" "Fire Quiver" "Ruby Ring" "Gargantuan Life Flask" "Goldcast Cuffs" "Studded Greatclub" "Rusted Cuirass" "Rhoahide Coat" "Leather Vest" "Horned Crown" "Wooden Club" "Lizardscale Boots" "Ornate Buckler" "Sombre Gloves" "Engraved Focus" "Hunting Spear" "Leaden Greathammer" "Delirium Tablet" "Chain Mail" "Warrior Greathelm" "Iron Greaves" "Twig Circlet" "Acrid Wand" "War Spear" "Braced Sabatons" "Doubled Gauntlets" "Twig Focus" "Elite Greathelm" "Golden Visage" "Intricate Gloves" "Splintered Tower Shield" "Stitched Gloves" "Braced Tower Shield" "Dyad Crossbow" "Bolstered Mitts" "Penetrating Quiver" "Leather Buckler" "Ashen Staff" "Studded Vest" "Voltaic Staff" "Iron Cuirass" "Hunter Hood" "Volatile Wand" "Guarded Helm" "Soldier Greathelm" "Artillery Bow" "Omen Sceptre" "Quilted Vest" "Slim Mace" "Embossed Boots" "Threaded Shoes" "Elementalist Robe" "Waxed Jacket" "Abyssal Signet" "Firm Bracers" "Felled Greatclub" "Shaman Mantle" "Familial Talisman" "Mail Vestments" "Shabby Hood" "Vagabond Armour" "Visored Helm" "Ridged Buckler" "Linen Belt" "Full Plate" "Jewelled Gloves" "Hooded Mask" "Rough Greaves" "Attuned Wand" "Lapis Amulet" "Tempered Mitts" "Rampart Tower Shield" "Makeshift Crossbow" "Steelpoint Quarterstaff" "Bone Raiment" "Wooden Buckler" "Sigil Crest Shield" "Stacked Sabatons" "Torn Gloves" "Cloaked Mail" "Long Quarterstaff" "Keth Raiment" "Serpentscale Coat" "Lace Hood" "Tense Crossbow" "Blunt Quiver" "Anchorite Garb" "Plated Buckler" "Lunar Amulet" "Emblem Crest Shield" "Bone Wand" "Warpick" "Marching Mace" "Tonal Focus" "Temple Maul" "Spiked Buckler" "Zealot Bow" "Spined Bracers" "Sacrificial Mantle" "Hardwood Spear" "Recurve Bow" "Leatherbound Hood" "Gelid Staff" "Rogue Armour" "Hexer's Robe" "Corsair Cap" "Wrapped Quarterstaff" "Tapestry Relic" "Seal Relic" "Scimitar" "Wayfarer Jacket" "Rattling Sceptre" "Wicker Tiara" "Cultist Greathammer" "Crystal Focus" "Azure Amulet" "Lamellar Mail" "Bronze Greaves" "Mail Sabatons" "Sacral Quiver" "Cleric Vestments" "Amphora Relic" "Kalguuran Cuffs" "Scout's Vest" "Raider Plate" "Gothic Quarterstaff" "Cowled Helm" "Solid Mask" "Shielded Helm" "Withered Wand" "Steeltoe Boots" "Pointed Maul" "Forge Maul" "Ironhead Spear" "Plate Gauntlets" "Plated Raiment" "Beaded Circlet" "Secured Leggings" "Steel Plate" "Tideseer Mantle" "Barricade Tower Shield" "Glass Shank" "Silk Slippers" "Painted Tower Shield" "Smithing Hammer" "Strider Vest"
+  PlayEffect Brown
+  MinimapIcon 2 Brown Kite
+
+Show # All Remaining Uniques (uniques-hide-remaining)
+  Rarity == Unique
+
+Show # Unknown Uniques (uniques-unknown)
+  Rarity == Unique
+  PlayEffect Brown
+  MinimapIcon 1 Brown Kite
+  SetTextColor 53 30 14 255
+  SetBackgroundColor 175 96 37 240
+  SetBorderColor 53 30 14 255
+  SetFontSize 37
+  PlayAlertSound 6 300
+
+#######################################################
+### Currency Rules
+#######################################################
+
+Show # Large Gold Stack Area Level ≤ 20 (gold-leveling)
+  StackSize >= 75
+  AreaLevel <= 20
+  Class == "Stackable Currency"
+  BaseType == "Gold"
+  PlayEffect White
+  MinimapIcon 2 White Star
+  SetBackgroundColor 0 0 0 170
+
+Show # Normal Gold Stack Area Level ≤ 20 (gold-leveling)
+  StackSize >= 1
+  AreaLevel <= 20
+  Class == "Stackable Currency"
+  BaseType == "Gold"
+  SetBackgroundColor 0 0 0 170
+
+Show # Large Gold Stack Area Level ≤ 40 (gold-leveling)
+  StackSize >= 100
+  AreaLevel <= 40
+  Class == "Stackable Currency"
+  BaseType == "Gold"
+  PlayEffect White
+  MinimapIcon 2 White Star
+  SetBackgroundColor 0 0 0 170
+
+Show # Normal Gold Stack Area Level ≤ 40 (gold-leveling)
+  StackSize >= 5
+  AreaLevel <= 40
+  Class == "Stackable Currency"
+  BaseType == "Gold"
+  SetBackgroundColor 0 0 0 170
+
+Hide # Small Gold Stack Area Level ≤ 40 (gold-leveling)
+  AreaLevel <= 40
+  Class == "Stackable Currency"
+  BaseType == "Gold"
+  DisableDropSound
+
+Show # Large Gold Stack Area Level ≤ 60 (gold-leveling)
+  StackSize >= 250
+  AreaLevel <= 60
+  Class == "Stackable Currency"
+  BaseType == "Gold"
+  PlayEffect White
+  MinimapIcon 2 White Star
+  SetBackgroundColor 0 0 0 170
+
+Show # Normal Gold Stack Area Level ≤ 60 (gold-leveling)
+  StackSize >= 15
+  AreaLevel <= 60
+  Class == "Stackable Currency"
+  BaseType == "Gold"
+  SetBackgroundColor 0 0 0 170
+
+Hide # Small Gold Stack Area Level ≤ 60 (gold-leveling)
+  AreaLevel <= 60
+  Class == "Stackable Currency"
+  BaseType == "Gold"
+  DisableDropSound
+
+Show # Large Gold Stack Area Level ≤ 70 (gold-leveling)
+  StackSize >= 500
+  AreaLevel <= 70
+  Class == "Stackable Currency"
+  BaseType == "Gold"
+  PlayEffect White
+  MinimapIcon 2 White Star
+  SetBackgroundColor 0 0 0 170
+
+Show # Normal Gold Stack Area Level ≤ 70 (gold-leveling)
+  StackSize >= 40
+  AreaLevel <= 70
+  Class == "Stackable Currency"
+  BaseType == "Gold"
+  SetBackgroundColor 0 0 0 170
+
+Hide # Small Gold Stack Area Level ≤ 70 (gold-leveling)
+  AreaLevel <= 70
+  Class == "Stackable Currency"
+  BaseType == "Gold"
+  DisableDropSound
+
+Show # Large Gold Stack (gold-leveling)
+  StackSize >= 1000
+  Class == "Stackable Currency"
+  BaseType == "Gold"
+  PlayEffect White
+  MinimapIcon 2 White Star
+  SetBackgroundColor 0 0 0 170
+
+Show # Normal Gold Stack (gold-leveling)
+  StackSize >= 75
+  Class == "Stackable Currency"
+  BaseType == "Gold"
+  SetBackgroundColor 0 0 0 170
+
+Hide # Small Gold Stack (gold-leveling)
+  Class == "Stackable Currency"
+  BaseType == "Gold"
+  DisableDropSound
+
+Show # Large Verisium Stack Area Level ≤ 20 (verisium-leveling)
+  StackSize >= 10
+  AreaLevel <= 20
+  Class == "Stackable Currency"
+  BaseType == "Verisium"
+  PlayEffect White
+  MinimapIcon 2 White Star
+
+Show # Normal Verisium Stack Area Level ≤ 20 (verisium-leveling)
+  StackSize >= 1
+  AreaLevel <= 20
+  Class == "Stackable Currency"
+  BaseType == "Verisium"
+
+Show # Large Verisium Stack Area Level ≤ 40 (verisium-leveling)
+  StackSize >= 20
+  AreaLevel <= 40
+  Class == "Stackable Currency"
+  BaseType == "Verisium"
+  PlayEffect White
+  MinimapIcon 2 White Star
+
+Show # Normal Verisium Stack Area Level ≤ 40 (verisium-leveling)
+  StackSize >= 1
+  AreaLevel <= 40
+  Class == "Stackable Currency"
+  BaseType == "Verisium"
+
+Show # Large Verisium Stack Area Level ≤ 60 (verisium-leveling)
+  StackSize >= 40
+  AreaLevel <= 60
+  Class == "Stackable Currency"
+  BaseType == "Verisium"
+  PlayEffect White
+  MinimapIcon 2 White Star
+
+Show # Normal Verisium Stack Area Level ≤ 60 (verisium-leveling)
+  StackSize >= 1
+  AreaLevel <= 60
+  Class == "Stackable Currency"
+  BaseType == "Verisium"
+
+Show # Large Verisium Stack Area Level ≤ 70 (verisium-leveling)
+  StackSize >= 50
+  AreaLevel <= 70
+  Class == "Stackable Currency"
+  BaseType == "Verisium"
+  PlayEffect White
+  MinimapIcon 2 White Star
+
+Show # Normal Verisium Stack Area Level ≤ 70 (verisium-leveling)
+  StackSize >= 5
+  AreaLevel <= 70
+  Class == "Stackable Currency"
+  BaseType == "Verisium"
+
+Hide # Small Verisium Stack Area Level ≤ 70 (verisium-leveling)
+  AreaLevel <= 70
+  Class == "Stackable Currency"
+  BaseType == "Verisium"
+  DisableDropSound
+
+Show # Large Verisium Stack (verisium-leveling)
+  StackSize >= 75
+  Class == "Stackable Currency"
+  BaseType == "Verisium"
+  PlayEffect White
+  MinimapIcon 2 White Star
+
+Show # Normal Verisium Stack (verisium-leveling)
+  StackSize >= 10
+  Class == "Stackable Currency"
+  BaseType == "Verisium"
+
+Hide # Small Verisium Stack (verisium-leveling)
+  Class == "Stackable Currency"
+  BaseType == "Verisium"
+  DisableDropSound
+
+#######################################################
+### Map Rules
+#######################################################
+
+Show # Rare Waystones (waystones-rare)
+  BaseType "Waystone"
+  Rarity == Rare
+  PlayEffect Orange
+  MinimapIcon 2 Orange Diamond
+  PlayAlertSound 2 200
+
+Show # Other Waystones (waystones-other)
+  BaseType "Waystone"
+  Rarity <= Magic
+  PlayEffect Yellow
+  MinimapIcon 2 Yellow Diamond
+  PlayAlertSound 2 200
+
+#######################################################
+### Crafting Base Rules
+#######################################################
+
+#######################################################
+### My Gear Highlight Rules
+#######################################################
+
+#######################################################
+### Other Crafting Base Rules
+#######################################################
+
+Show # High Item Level Charms (charms-high-ilevel)
+  ItemLevel >= 82
+  Class == "Charms"
+  BaseType == "Thawing Charm" "Silver Charm" "Golden Charm" "Staunching Charm" "Stone Charm"
+  Rarity == Normal
+
+#######################################################
+### Identified Item Rules
+#######################################################
+
+Show # All Identified Items (identified-item-show-all)
+  Identified True
+
+#######################################################
+### Restricted Mod Identified Item Rules
+#######################################################
+
+#######################################################
+### My Gear Rules
+#######################################################
+
+#######################################################
+### Leveling Gear Rules
+#######################################################
+
+Show # Starter Weapons on The Riverbank (gear-leveling-weapons-normal)
+  AreaLevel >= 1
+  AreaLevel <= 1
+  BaseType == "Wooden Club" "Crude Bow" "Makeshift Crossbow" "Wrapped Quarterstaff" "Hardwood Spear" "Leather Buckler" "Voltaic Staff" "Changeling Talisman" "Withered Wand" "Rattling Sceptre" "Ashen Staff"
+  Rarity == Normal
+
+Show # Rare Leveling Weapons (gear-leveling-weapons-rare)
+  AreaLevel <= 20
+  Class == "One Hand Maces" "Two Hand Maces"
+  Rarity == Rare
+
+Show # Rare Leveling Weapons (gear-leveling-weapons-rare)
+  DropLevel >= 5
+  AreaLevel <= 25
+  Class == "One Hand Maces" "Two Hand Maces"
+  Rarity == Rare
+
+Show # Rare Leveling Weapons (gear-leveling-weapons-rare)
+  DropLevel >= 10
+  AreaLevel <= 30
+  Class == "One Hand Maces" "Two Hand Maces"
+  Rarity == Rare
+
+Show # Rare Leveling Weapons (gear-leveling-weapons-rare)
+  DropLevel >= 15
+  AreaLevel <= 35
+  Class == "One Hand Maces" "Two Hand Maces"
+  Rarity == Rare
+
+Show # Rare Leveling Weapons (gear-leveling-weapons-rare)
+  DropLevel >= 20
+  AreaLevel <= 40
+  Class == "One Hand Maces" "Two Hand Maces"
+  Rarity == Rare
+
+Show # Rare Leveling Weapons (gear-leveling-weapons-rare)
+  DropLevel >= 25
+  AreaLevel <= 45
+  Class == "One Hand Maces" "Two Hand Maces"
+  Rarity == Rare
+
+Show # Rare Leveling Weapons (gear-leveling-weapons-rare)
+  DropLevel >= 30
+  AreaLevel <= 50
+  Class == "One Hand Maces" "Two Hand Maces"
+  Rarity == Rare
+
+Show # Rare Leveling Weapons (gear-leveling-weapons-rare)
+  DropLevel >= 35
+  AreaLevel <= 55
+  Class == "One Hand Maces" "Two Hand Maces"
+  Rarity == Rare
+
+Show # Rare Leveling Weapons (gear-leveling-weapons-rare)
+  DropLevel >= 40
+  AreaLevel <= 60
+  Class == "One Hand Maces" "Two Hand Maces"
+  Rarity == Rare
+
+Show # Rare Leveling Weapons (gear-leveling-weapons-rare)
+  DropLevel >= 45
+  AreaLevel <= 65
+  Class == "One Hand Maces" "Two Hand Maces"
+  Rarity == Rare
+
+Show # Rare Leveling Weapons (gear-leveling-weapons-rare)
+  DropLevel >= 50
+  AreaLevel <= 70
+  Class == "One Hand Maces" "Two Hand Maces"
+  Rarity == Rare
+
+Show # Magic Leveling Weapons (gear-leveling-weapons-magic)
+  AreaLevel <= 10
+  Class == "One Hand Maces" "Two Hand Maces"
+  Rarity == Magic
+
+Show # Magic Leveling Weapons (gear-leveling-weapons-magic)
+  DropLevel >= 5
+  AreaLevel <= 15
+  Class == "One Hand Maces" "Two Hand Maces"
+  Rarity == Magic
+
+Show # Magic Leveling Weapons (gear-leveling-weapons-magic)
+  DropLevel >= 10
+  AreaLevel <= 20
+  Class == "One Hand Maces" "Two Hand Maces"
+  Rarity == Magic
+
+Show # Magic Leveling Weapons (gear-leveling-weapons-magic)
+  DropLevel >= 15
+  AreaLevel <= 25
+  Class == "One Hand Maces" "Two Hand Maces"
+  Rarity == Magic
+
+Show # Magic Leveling Weapons (gear-leveling-weapons-magic)
+  DropLevel >= 20
+  AreaLevel <= 30
+  Class == "One Hand Maces" "Two Hand Maces"
+  Rarity == Magic
+
+Show # Magic Leveling Weapons (gear-leveling-weapons-magic)
+  DropLevel >= 25
+  AreaLevel <= 35
+  Class == "One Hand Maces" "Two Hand Maces"
+  Rarity == Magic
+
+Show # Magic Leveling Weapons (gear-leveling-weapons-magic)
+  DropLevel >= 30
+  AreaLevel <= 40
+  Class == "One Hand Maces" "Two Hand Maces"
+  Rarity == Magic
+
+Show # Magic Leveling Weapons (gear-leveling-weapons-magic)
+  DropLevel >= 35
+  AreaLevel <= 45
+  Class == "One Hand Maces" "Two Hand Maces"
+  Rarity == Magic
+
+Show # Magic Leveling Weapons (gear-leveling-weapons-magic)
+  DropLevel >= 40
+  AreaLevel <= 50
+  Class == "One Hand Maces" "Two Hand Maces"
+  Rarity == Magic
+
+Show # Magic Leveling Weapons (gear-leveling-weapons-magic)
+  DropLevel >= 45
+  AreaLevel <= 55
+  Class == "One Hand Maces" "Two Hand Maces"
+  Rarity == Magic
+
+Show # Magic Leveling Weapons (gear-leveling-weapons-magic)
+  DropLevel >= 50
+  AreaLevel <= 60
+  Class == "One Hand Maces" "Two Hand Maces"
+  Rarity == Magic
+
+Show # Magic Leveling Weapons (gear-leveling-weapons-magic)
+  DropLevel >= 55
+  AreaLevel <= 65
+  Class == "One Hand Maces" "Two Hand Maces"
+  Rarity == Magic
+
+Show # Magic Leveling Weapons (gear-leveling-weapons-magic)
+  DropLevel >= 60
+  AreaLevel <= 70
+  Class == "One Hand Maces" "Two Hand Maces"
+  Rarity == Magic
+
+Show # Normal Leveling Weapons (gear-leveling-weapons-normal)
+  AreaLevel <= 5
+  Class == "One Hand Maces" "Two Hand Maces"
+  Rarity == Normal
+
+Show # Normal Leveling Weapons (gear-leveling-weapons-normal)
+  DropLevel >= 5
+  AreaLevel <= 10
+  Class == "One Hand Maces" "Two Hand Maces"
+  Rarity == Normal
+
+Show # Normal Leveling Weapons (gear-leveling-weapons-normal)
+  DropLevel >= 10
+  AreaLevel <= 15
+  Class == "One Hand Maces" "Two Hand Maces"
+  Rarity == Normal
+
+Show # Normal Leveling Weapons (gear-leveling-weapons-normal)
+  DropLevel >= 15
+  AreaLevel <= 20
+  Class == "One Hand Maces" "Two Hand Maces"
+  Rarity == Normal
+
+Show # Normal Leveling Weapons (gear-leveling-weapons-normal)
+  DropLevel >= 20
+  AreaLevel <= 25
+  Class == "One Hand Maces" "Two Hand Maces"
+  Rarity == Normal
+
+Show # Normal Leveling Weapons (gear-leveling-weapons-normal)
+  DropLevel >= 25
+  AreaLevel <= 30
+  Class == "One Hand Maces" "Two Hand Maces"
+  Rarity == Normal
+
+Show # Normal Leveling Weapons (gear-leveling-weapons-normal)
+  DropLevel >= 30
+  AreaLevel <= 35
+  Class == "One Hand Maces" "Two Hand Maces"
+  Rarity == Normal
+
+Show # Normal Leveling Weapons (gear-leveling-weapons-normal)
+  DropLevel >= 35
+  AreaLevel <= 40
+  Class == "One Hand Maces" "Two Hand Maces"
+  Rarity == Normal
+
+Show # Normal Leveling Weapons (gear-leveling-weapons-normal)
+  DropLevel >= 40
+  AreaLevel <= 45
+  Class == "One Hand Maces" "Two Hand Maces"
+  Rarity == Normal
+
+Show # Normal Leveling Weapons (gear-leveling-weapons-normal)
+  DropLevel >= 45
+  AreaLevel <= 50
+  Class == "One Hand Maces" "Two Hand Maces"
+  Rarity == Normal
+
+Show # Normal Leveling Weapons (gear-leveling-weapons-normal)
+  DropLevel >= 50
+  AreaLevel <= 55
+  Class == "One Hand Maces" "Two Hand Maces"
+  Rarity == Normal
+
+Show # Normal Leveling Weapons (gear-leveling-weapons-normal)
+  DropLevel >= 55
+  AreaLevel <= 60
+  Class == "One Hand Maces" "Two Hand Maces"
+  Rarity == Normal
+
+Show # Normal Leveling Weapons (gear-leveling-weapons-normal)
+  DropLevel >= 60
+  AreaLevel <= 65
+  Class == "One Hand Maces" "Two Hand Maces"
+  Rarity == Normal
+
+Show # Normal Leveling Weapons (gear-leveling-weapons-normal)
+  DropLevel >= 65
+  AreaLevel <= 70
+  Class == "One Hand Maces" "Two Hand Maces"
+  Rarity == Normal
+
+Show # Magic & Rare Leveling Boots (gear-leveling-armour-magic-rare-boots)
+  AreaLevel <= 20
+  Class == "Boots"
+  Rarity >= Magic
+  Rarity <= Rare
+
+Show # Rare Leveling Armour (gear-leveling-armour-rare)
+  BaseArmour >= 1
+  BaseEvasion == 0
+  BaseEnergyShield == 0
+  AreaLevel <= 20
+  Class == "Body Armours" "Boots" "Gloves" "Helmets" "Shields"
+  Rarity == Rare
+
+Show # Rare Leveling Armour (gear-leveling-armour-rare)
+  BaseArmour >= 1
+  BaseEvasion == 0
+  BaseEnergyShield == 0
+  DropLevel >= 5
+  AreaLevel <= 25
+  Class == "Body Armours" "Boots" "Gloves" "Helmets" "Shields"
+  Rarity == Rare
+
+Show # Rare Leveling Armour (gear-leveling-armour-rare)
+  BaseArmour >= 1
+  BaseEvasion == 0
+  BaseEnergyShield == 0
+  DropLevel >= 10
+  AreaLevel <= 30
+  Class == "Body Armours" "Boots" "Gloves" "Helmets" "Shields"
+  Rarity == Rare
+
+Show # Rare Leveling Armour (gear-leveling-armour-rare)
+  BaseArmour >= 1
+  BaseEvasion == 0
+  BaseEnergyShield == 0
+  DropLevel >= 15
+  AreaLevel <= 35
+  Class == "Body Armours" "Boots" "Gloves" "Helmets" "Shields"
+  Rarity == Rare
+
+Show # Rare Leveling Armour (gear-leveling-armour-rare)
+  BaseArmour >= 1
+  BaseEvasion == 0
+  BaseEnergyShield == 0
+  DropLevel >= 20
+  AreaLevel <= 40
+  Class == "Body Armours" "Boots" "Gloves" "Helmets" "Shields"
+  Rarity == Rare
+
+Show # Rare Leveling Armour (gear-leveling-armour-rare)
+  BaseArmour >= 1
+  BaseEvasion == 0
+  BaseEnergyShield == 0
+  DropLevel >= 25
+  AreaLevel <= 45
+  Class == "Body Armours" "Boots" "Gloves" "Helmets" "Shields"
+  Rarity == Rare
+
+Show # Rare Leveling Armour (gear-leveling-armour-rare)
+  BaseArmour >= 1
+  BaseEvasion == 0
+  BaseEnergyShield == 0
+  DropLevel >= 30
+  AreaLevel <= 50
+  Class == "Body Armours" "Boots" "Gloves" "Helmets" "Shields"
+  Rarity == Rare
+
+Show # Rare Leveling Armour (gear-leveling-armour-rare)
+  BaseArmour >= 1
+  BaseEvasion == 0
+  BaseEnergyShield == 0
+  DropLevel >= 35
+  AreaLevel <= 55
+  Class == "Body Armours" "Boots" "Gloves" "Helmets" "Shields"
+  Rarity == Rare
+
+Show # Rare Leveling Armour (gear-leveling-armour-rare)
+  BaseArmour >= 1
+  BaseEvasion == 0
+  BaseEnergyShield == 0
+  DropLevel >= 40
+  AreaLevel <= 60
+  Class == "Body Armours" "Boots" "Gloves" "Helmets" "Shields"
+  Rarity == Rare
+
+Show # Rare Leveling Armour (gear-leveling-armour-rare)
+  BaseArmour >= 1
+  BaseEvasion == 0
+  BaseEnergyShield == 0
+  DropLevel >= 45
+  AreaLevel <= 65
+  Class == "Body Armours" "Boots" "Gloves" "Helmets" "Shields"
+  Rarity == Rare
+
+Show # Rare Leveling Armour (gear-leveling-armour-rare)
+  BaseArmour >= 1
+  BaseEvasion == 0
+  BaseEnergyShield == 0
+  DropLevel >= 50
+  AreaLevel <= 70
+  Class == "Body Armours" "Boots" "Gloves" "Helmets" "Shields"
+  Rarity == Rare
+
+Show # Magic Leveling Armour (gear-leveling-armour-magic)
+  BaseArmour >= 1
+  BaseEvasion == 0
+  BaseEnergyShield == 0
+  AreaLevel <= 10
+  Class == "Body Armours" "Boots" "Gloves" "Helmets" "Shields"
+  Rarity == Magic
+
+Show # Magic Leveling Armour (gear-leveling-armour-magic)
+  BaseArmour >= 1
+  BaseEvasion == 0
+  BaseEnergyShield == 0
+  DropLevel >= 5
+  AreaLevel <= 15
+  Class == "Body Armours" "Boots" "Gloves" "Helmets" "Shields"
+  Rarity == Magic
+
+Show # Magic Leveling Armour (gear-leveling-armour-magic)
+  BaseArmour >= 1
+  BaseEvasion == 0
+  BaseEnergyShield == 0
+  DropLevel >= 10
+  AreaLevel <= 20
+  Class == "Body Armours" "Boots" "Gloves" "Helmets" "Shields"
+  Rarity == Magic
+
+Show # Magic Leveling Armour (gear-leveling-armour-magic)
+  BaseArmour >= 1
+  BaseEvasion == 0
+  BaseEnergyShield == 0
+  DropLevel >= 15
+  AreaLevel <= 25
+  Class == "Body Armours" "Boots" "Gloves" "Helmets" "Shields"
+  Rarity == Magic
+
+Show # Magic Leveling Armour (gear-leveling-armour-magic)
+  BaseArmour >= 1
+  BaseEvasion == 0
+  BaseEnergyShield == 0
+  DropLevel >= 20
+  AreaLevel <= 30
+  Class == "Body Armours" "Boots" "Gloves" "Helmets" "Shields"
+  Rarity == Magic
+
+Show # Magic Leveling Armour (gear-leveling-armour-magic)
+  BaseArmour >= 1
+  BaseEvasion == 0
+  BaseEnergyShield == 0
+  DropLevel >= 25
+  AreaLevel <= 35
+  Class == "Body Armours" "Boots" "Gloves" "Helmets" "Shields"
+  Rarity == Magic
+
+Show # Magic Leveling Armour (gear-leveling-armour-magic)
+  BaseArmour >= 1
+  BaseEvasion == 0
+  BaseEnergyShield == 0
+  DropLevel >= 30
+  AreaLevel <= 40
+  Class == "Body Armours" "Boots" "Gloves" "Helmets" "Shields"
+  Rarity == Magic
+
+Show # Magic Leveling Armour (gear-leveling-armour-magic)
+  BaseArmour >= 1
+  BaseEvasion == 0
+  BaseEnergyShield == 0
+  DropLevel >= 35
+  AreaLevel <= 45
+  Class == "Body Armours" "Boots" "Gloves" "Helmets" "Shields"
+  Rarity == Magic
+
+Show # Magic Leveling Armour (gear-leveling-armour-magic)
+  BaseArmour >= 1
+  BaseEvasion == 0
+  BaseEnergyShield == 0
+  DropLevel >= 40
+  AreaLevel <= 50
+  Class == "Body Armours" "Boots" "Gloves" "Helmets" "Shields"
+  Rarity == Magic
+
+Show # Magic Leveling Armour (gear-leveling-armour-magic)
+  BaseArmour >= 1
+  BaseEvasion == 0
+  BaseEnergyShield == 0
+  DropLevel >= 45
+  AreaLevel <= 55
+  Class == "Body Armours" "Boots" "Gloves" "Helmets" "Shields"
+  Rarity == Magic
+
+Show # Magic Leveling Armour (gear-leveling-armour-magic)
+  BaseArmour >= 1
+  BaseEvasion == 0
+  BaseEnergyShield == 0
+  DropLevel >= 50
+  AreaLevel <= 60
+  Class == "Body Armours" "Boots" "Gloves" "Helmets" "Shields"
+  Rarity == Magic
+
+Show # Magic Leveling Armour (gear-leveling-armour-magic)
+  BaseArmour >= 1
+  BaseEvasion == 0
+  BaseEnergyShield == 0
+  DropLevel >= 55
+  AreaLevel <= 65
+  Class == "Body Armours" "Boots" "Gloves" "Helmets" "Shields"
+  Rarity == Magic
+
+Show # Magic Leveling Armour (gear-leveling-armour-magic)
+  BaseArmour >= 1
+  BaseEvasion == 0
+  BaseEnergyShield == 0
+  DropLevel >= 60
+  AreaLevel <= 70
+  Class == "Body Armours" "Boots" "Gloves" "Helmets" "Shields"
+  Rarity == Magic
+
+Show # Normal Leveling Armour (gear-leveling-armour-normal)
+  BaseArmour >= 1
+  BaseEvasion == 0
+  BaseEnergyShield == 0
+  AreaLevel <= 5
+  Class == "Body Armours" "Boots" "Gloves" "Helmets" "Shields"
+  Rarity == Normal
+
+Show # Normal Leveling Armour (gear-leveling-armour-normal)
+  BaseArmour >= 1
+  BaseEvasion == 0
+  BaseEnergyShield == 0
+  DropLevel >= 5
+  AreaLevel <= 10
+  Class == "Body Armours" "Boots" "Gloves" "Helmets" "Shields"
+  Rarity == Normal
+
+Show # Normal Leveling Armour (gear-leveling-armour-normal)
+  BaseArmour >= 1
+  BaseEvasion == 0
+  BaseEnergyShield == 0
+  DropLevel >= 10
+  AreaLevel <= 15
+  Class == "Body Armours" "Boots" "Gloves" "Helmets" "Shields"
+  Rarity == Normal
+
+Show # Normal Leveling Armour (gear-leveling-armour-normal)
+  BaseArmour >= 1
+  BaseEvasion == 0
+  BaseEnergyShield == 0
+  DropLevel >= 15
+  AreaLevel <= 20
+  Class == "Body Armours" "Boots" "Gloves" "Helmets" "Shields"
+  Rarity == Normal
+
+Show # Normal Leveling Armour (gear-leveling-armour-normal)
+  BaseArmour >= 1
+  BaseEvasion == 0
+  BaseEnergyShield == 0
+  DropLevel >= 20
+  AreaLevel <= 25
+  Class == "Body Armours" "Boots" "Gloves" "Helmets" "Shields"
+  Rarity == Normal
+
+Show # Normal Leveling Armour (gear-leveling-armour-normal)
+  BaseArmour >= 1
+  BaseEvasion == 0
+  BaseEnergyShield == 0
+  DropLevel >= 25
+  AreaLevel <= 30
+  Class == "Body Armours" "Boots" "Gloves" "Helmets" "Shields"
+  Rarity == Normal
+
+Show # Normal Leveling Armour (gear-leveling-armour-normal)
+  BaseArmour >= 1
+  BaseEvasion == 0
+  BaseEnergyShield == 0
+  DropLevel >= 30
+  AreaLevel <= 35
+  Class == "Body Armours" "Boots" "Gloves" "Helmets" "Shields"
+  Rarity == Normal
+
+Show # Normal Leveling Armour (gear-leveling-armour-normal)
+  BaseArmour >= 1
+  BaseEvasion == 0
+  BaseEnergyShield == 0
+  DropLevel >= 35
+  AreaLevel <= 40
+  Class == "Body Armours" "Boots" "Gloves" "Helmets" "Shields"
+  Rarity == Normal
+
+Show # Normal Leveling Armour (gear-leveling-armour-normal)
+  BaseArmour >= 1
+  BaseEvasion == 0
+  BaseEnergyShield == 0
+  DropLevel >= 40
+  AreaLevel <= 45
+  Class == "Body Armours" "Boots" "Gloves" "Helmets" "Shields"
+  Rarity == Normal
+
+Show # Normal Leveling Armour (gear-leveling-armour-normal)
+  BaseArmour >= 1
+  BaseEvasion == 0
+  BaseEnergyShield == 0
+  DropLevel >= 45
+  AreaLevel <= 50
+  Class == "Body Armours" "Boots" "Gloves" "Helmets" "Shields"
+  Rarity == Normal
+
+Show # Normal Leveling Armour (gear-leveling-armour-normal)
+  BaseArmour >= 1
+  BaseEvasion == 0
+  BaseEnergyShield == 0
+  DropLevel >= 50
+  AreaLevel <= 55
+  Class == "Body Armours" "Boots" "Gloves" "Helmets" "Shields"
+  Rarity == Normal
+
+Show # Normal Leveling Armour (gear-leveling-armour-normal)
+  BaseArmour >= 1
+  BaseEvasion == 0
+  BaseEnergyShield == 0
+  DropLevel >= 55
+  AreaLevel <= 60
+  Class == "Body Armours" "Boots" "Gloves" "Helmets" "Shields"
+  Rarity == Normal
+
+Show # Normal Leveling Armour (gear-leveling-armour-normal)
+  BaseArmour >= 1
+  BaseEvasion == 0
+  BaseEnergyShield == 0
+  DropLevel >= 60
+  AreaLevel <= 65
+  Class == "Body Armours" "Boots" "Gloves" "Helmets" "Shields"
+  Rarity == Normal
+
+Show # Normal Leveling Armour (gear-leveling-armour-normal)
+  BaseArmour >= 1
+  BaseEvasion == 0
+  BaseEnergyShield == 0
+  DropLevel >= 65
+  AreaLevel <= 70
+  Class == "Body Armours" "Boots" "Gloves" "Helmets" "Shields"
+  Rarity == Normal
+
+Show # Leveling Rare Gear (First Areas) (gear-leveling-rare-first-areas)
+  AreaLevel <= 5
+  Rarity == Rare
+
+#######################################################
+### Other Gear Rules
+#######################################################
+
+Show # T5 Rare Unidentified Weapons (gear-unidentified-tier-rare-t5)
+  UnidentifiedItemTier >= 5
+  Class == "Bows" "Crossbows" "Foci" "One Hand Maces" "Quivers" "Quarterstaves" "Sceptres" "Spears" "Talismans" "Staves" "Two Hand Maces" "Wands"
+  Rarity == Rare
+  PlayEffect Orange
+  MinimapIcon 2 Orange Kite
+  PlayAlertSound 2 200
+
+Show # T2 Rare Unidentified Weapons (gear-unidentified-tier-rare-t2)
+  UnidentifiedItemTier >= 2
+  Class == "Bows" "Crossbows" "Foci" "One Hand Maces" "Quivers" "Quarterstaves" "Sceptres" "Spears" "Talismans" "Staves" "Two Hand Maces" "Wands"
+  Rarity == Rare
+
+Show # T5 Rare Unidentified Armour (gear-unidentified-tier-rare-t5)
+  UnidentifiedItemTier >= 5
+  Class == "Body Armours" "Helmets" "Gloves" "Boots" "Shields" "Bucklers"
+  Rarity == Rare
+  PlayEffect Orange
+  MinimapIcon 2 Orange Kite
+  PlayAlertSound 2 200
+
+Show # T2 Rare Unidentified Armour (gear-unidentified-tier-rare-t2)
+  UnidentifiedItemTier >= 2
+  Class == "Body Armours" "Helmets" "Gloves" "Boots" "Shields" "Bucklers"
+  Rarity == Rare
+
+Show # T2 Magic Unidentified Weapons (gear-unidentified-tier-magic-t2)
+  UnidentifiedItemTier >= 2
+  Class == "Bows" "Crossbows" "Foci" "One Hand Maces" "Quivers" "Quarterstaves" "Sceptres" "Spears" "Talismans" "Staves" "Two Hand Maces" "Wands"
+  Rarity == Magic
+
+Show # T2 Magic Unidentified Armour (gear-unidentified-tier-magic-t2)
+  UnidentifiedItemTier >= 2
+  Class == "Body Armours" "Helmets" "Gloves" "Boots" "Shields" "Bucklers"
+  Rarity == Magic
+
+#######################################################
+### Socketed & Quality Gear Rules
+#######################################################
+
+Show # Socketed Gear (gear-salvaging-sockets)
+  Sockets >= 1
+
+Show # All Quality Martial Weapons (gear-salvaging-quality-weapons-martial)
+  Quality >= 1
+  Class == "Bows" "Crossbows" "Foci" "One Hand Maces" "Quarterstaves" "Quivers" "Two Hand Maces" "Spears" "Talismans"
+  Width <= 2
+  Height <= 4
+
+Show # All Quality Caster Weapons (gear-salvaging-quality-weapons-caster)
+  Quality >= 1
+  Class == "Sceptres" "Staves" "Wands"
+  Width <= 2
+  Height <= 4
+
+Show # All Quality Armour (gear-salvaging-quality-armour)
+  Quality >= 1
+  Class == "Body Armours" "Helmets" "Gloves" "Boots" "Shields" "Bucklers"
+  Width <= 2
+  Height <= 4
+
+#######################################################
+### Remaining Gear Rules
+#######################################################
+
+Show # Vendoring Rare Items (gear-hidden-vendoring-rares)
+  Class == "Bows" "Crossbows" "Foci" "One Hand Maces" "Quivers" "Quarterstaves" "Sceptres" "Spears" "Talismans" "Staves" "Two Hand Maces" "Wands" "Body Armours" "Helmets" "Gloves" "Boots" "Shields" "Bucklers"
+  AreaLevel <= 40
+  Rarity == Rare
+  SetTextColor 254 224 85 153
+  SetBackgroundColor 0 0 0 153
+
+Show # Vendoring Magic Items (gear-hidden-vendoring-magic)
+  Class == "Bows" "Crossbows" "Foci" "One Hand Maces" "Quivers" "Quarterstaves" "Sceptres" "Spears" "Talismans" "Staves" "Two Hand Maces" "Wands" "Body Armours" "Helmets" "Gloves" "Boots" "Shields" "Bucklers"
+  AreaLevel <= 20
+  Rarity == Magic
+  Width <= 2
+  Height <= 2
+  SetTextColor 122 151 254 153
+  SetBackgroundColor 0 0 0 153
+
+Hide # Normal Gear (gear-hide-remaining)
+  Class == "Bows" "Crossbows" "Foci" "One Hand Maces" "Quivers" "Quarterstaves" "Sceptres" "Spears" "Talismans" "Staves" "Two Hand Maces" "Wands" "Body Armours" "Helmets" "Gloves" "Boots" "Shields" "Bucklers"
+  Rarity == Normal
+  SetTextColor 200 200 220 153
+  SetBackgroundColor 0 0 0 153
+  SetFontSize 21
+  DisableDropSound
+
+Hide # Magic Gear (gear-hide-remaining)
+  Class == "Bows" "Crossbows" "Foci" "One Hand Maces" "Quivers" "Quarterstaves" "Sceptres" "Spears" "Talismans" "Staves" "Two Hand Maces" "Wands" "Body Armours" "Helmets" "Gloves" "Boots" "Shields" "Bucklers"
+  Rarity == Magic
+  SetTextColor 122 151 254 153
+  SetBackgroundColor 0 0 0 153
+  SetFontSize 21
+  DisableDropSound
+
+Hide # Rare Gear (gear-hide-remaining)
+  Class == "Bows" "Crossbows" "Foci" "One Hand Maces" "Quivers" "Quarterstaves" "Sceptres" "Spears" "Talismans" "Staves" "Two Hand Maces" "Wands" "Body Armours" "Helmets" "Gloves" "Boots" "Shields" "Bucklers"
+  Rarity == Rare
+  SetTextColor 254 224 85 153
+  SetBackgroundColor 0 0 0 153
+  SetFontSize 21
+  DisableDropSound
+
+#######################################################
+### My Jewellery Highlight Rules
+#######################################################
+
+Show # My T5 Rare Amulets (jewellery-my-rare-t5/jewellery/2)
+  UnidentifiedItemTier >= 5
+  Class == "Amulets"
+  BaseType == "Gold Amulet" "Solar Amulet" "Dusk Amulet" "Gloam Amulet" "Penumbra Amulet" "Tenebrous Amulet" "Pearlescent Amulet" "Veridical Chain" "Lament Amulet" "Portent Amulet" "Absent Amulet" "Corona Amulet" "Distorted Amulet" "Twisted Amulet"
+  Rarity == Rare
+  PlayEffect Red
+  MinimapIcon 1 Red Kite
+  PlayAlertSound 6 300
+
+Show # My T2 Rare Amulets (jewellery-my-rare-t2/jewellery/2)
+  UnidentifiedItemTier >= 2
+  Class == "Amulets"
+  BaseType == "Gold Amulet" "Solar Amulet" "Dusk Amulet" "Gloam Amulet" "Penumbra Amulet" "Tenebrous Amulet" "Pearlescent Amulet" "Veridical Chain" "Lament Amulet" "Portent Amulet" "Absent Amulet" "Corona Amulet" "Distorted Amulet" "Twisted Amulet"
+  Rarity == Rare
+  PlayEffect Yellow
+  MinimapIcon 2 Yellow Kite
+  PlayAlertSound 2 200
+
+Show # My T3 Magic Amulets (jewellery-my-magic-t3/jewellery/2)
+  UnidentifiedItemTier >= 3
+  Class == "Amulets"
+  BaseType == "Gold Amulet" "Solar Amulet" "Dusk Amulet" "Gloam Amulet" "Penumbra Amulet" "Tenebrous Amulet" "Pearlescent Amulet" "Veridical Chain" "Lament Amulet" "Portent Amulet" "Absent Amulet" "Corona Amulet" "Distorted Amulet" "Twisted Amulet"
+  Rarity == Magic
+  PlayEffect Yellow
+  MinimapIcon 2 Yellow Kite
+  PlayAlertSound 2 200
+
+Show # My Excellent Item Level Amulets (jewellery-my-excellent-ilevel/jewellery/2)
+  ItemLevel >= 82
+  Class == "Amulets"
+  BaseType == "Gold Amulet" "Solar Amulet" "Dusk Amulet" "Gloam Amulet" "Penumbra Amulet" "Tenebrous Amulet" "Pearlescent Amulet" "Veridical Chain" "Lament Amulet" "Portent Amulet" "Absent Amulet" "Corona Amulet" "Distorted Amulet" "Twisted Amulet"
+  Rarity == Normal
+  PlayEffect White
+  MinimapIcon 2 White Kite
+
+Show # My Good Item Level Amulets (jewellery-my-good-ilevel/jewellery/2)
+  ItemLevel >= 81
+  Class == "Amulets"
+  BaseType == "Gold Amulet" "Solar Amulet" "Dusk Amulet" "Gloam Amulet" "Penumbra Amulet" "Tenebrous Amulet" "Pearlescent Amulet" "Veridical Chain" "Lament Amulet" "Portent Amulet" "Absent Amulet" "Corona Amulet" "Distorted Amulet" "Twisted Amulet"
+  Rarity == Normal
+
+Show # My T5 Rare Rings (jewellery-my-rare-t5/jewellery/1)
+  UnidentifiedItemTier >= 5
+  Class == "Rings"
+  BaseType == "Gold Ring" "Prismatic Ring" "Amethyst Ring" "Dusk Ring" "Gloam Ring" "Penumbra Ring" "Tenebrous Ring" "Abyssal Signet" "Biostatic Ring" "Vitalic Ring" "Mnemonic Ring" "Kinetic Ring" "Oneiric Ring" "Grasping Ring"
+  Rarity == Rare
+  PlayEffect Red
+  MinimapIcon 1 Red Kite
+  PlayAlertSound 6 300
+
+Show # My T2 Rare Rings (jewellery-my-rare-t2/jewellery/1)
+  UnidentifiedItemTier >= 2
+  Class == "Rings"
+  BaseType == "Gold Ring" "Prismatic Ring" "Amethyst Ring" "Dusk Ring" "Gloam Ring" "Penumbra Ring" "Tenebrous Ring" "Abyssal Signet" "Biostatic Ring" "Vitalic Ring" "Mnemonic Ring" "Kinetic Ring" "Oneiric Ring" "Grasping Ring"
+  Rarity == Rare
+  PlayEffect Yellow
+  MinimapIcon 2 Yellow Kite
+  PlayAlertSound 2 200
+
+Show # My T3 Magic Rings (jewellery-my-magic-t3/jewellery/1)
+  UnidentifiedItemTier >= 3
+  Class == "Rings"
+  BaseType == "Gold Ring" "Prismatic Ring" "Amethyst Ring" "Dusk Ring" "Gloam Ring" "Penumbra Ring" "Tenebrous Ring" "Abyssal Signet" "Biostatic Ring" "Vitalic Ring" "Mnemonic Ring" "Kinetic Ring" "Oneiric Ring" "Grasping Ring"
+  Rarity == Magic
+  PlayEffect Yellow
+  MinimapIcon 2 Yellow Kite
+  PlayAlertSound 2 200
+
+Show # My Excellent Item Level Rings (jewellery-my-excellent-ilevel/jewellery/1)
+  ItemLevel >= 82
+  Class == "Rings"
+  BaseType == "Gold Ring" "Prismatic Ring" "Amethyst Ring" "Dusk Ring" "Gloam Ring" "Penumbra Ring" "Tenebrous Ring" "Abyssal Signet" "Biostatic Ring" "Vitalic Ring" "Mnemonic Ring" "Kinetic Ring" "Oneiric Ring" "Grasping Ring"
+  Rarity == Normal
+  PlayEffect White
+  MinimapIcon 2 White Kite
+
+Show # My Good Item Level Rings (jewellery-my-good-ilevel/jewellery/1)
+  ItemLevel >= 81
+  Class == "Rings"
+  BaseType == "Gold Ring" "Prismatic Ring" "Amethyst Ring" "Dusk Ring" "Gloam Ring" "Penumbra Ring" "Tenebrous Ring" "Abyssal Signet" "Biostatic Ring" "Vitalic Ring" "Mnemonic Ring" "Kinetic Ring" "Oneiric Ring" "Grasping Ring"
+  Rarity == Normal
+
+Show # My T5 Rare Belts (jewellery-my-rare-t5/jewellery/3)
+  UnidentifiedItemTier >= 5
+  Class == "Belts"
+  BaseType == "Golden Obi" "Utility Belt" "Stalking Belt" "Invoking Belt" "Sinew Belt" "Forking Belt"
+  Rarity == Rare
+  PlayEffect Red
+  MinimapIcon 1 Red Kite
+  PlayAlertSound 6 300
+
+Show # My T2 Rare Belts (jewellery-my-rare-t2/jewellery/3)
+  UnidentifiedItemTier >= 2
+  Class == "Belts"
+  BaseType == "Golden Obi" "Utility Belt" "Stalking Belt" "Invoking Belt" "Sinew Belt" "Forking Belt"
+  Rarity == Rare
+  PlayEffect Yellow
+  MinimapIcon 2 Yellow Kite
+  PlayAlertSound 2 200
+
+Show # My T3 Magic Belts (jewellery-my-magic-t3/jewellery/3)
+  UnidentifiedItemTier >= 3
+  Class == "Belts"
+  BaseType == "Golden Obi" "Utility Belt" "Stalking Belt" "Invoking Belt" "Sinew Belt" "Forking Belt"
+  Rarity == Magic
+  PlayEffect Yellow
+  MinimapIcon 2 Yellow Kite
+  PlayAlertSound 2 200
+
+Show # My Excellent Item Level Belts (jewellery-my-excellent-ilevel/jewellery/3)
+  ItemLevel >= 82
+  Class == "Belts"
+  BaseType == "Golden Obi" "Utility Belt" "Stalking Belt" "Invoking Belt" "Sinew Belt" "Forking Belt"
+  Rarity == Normal
+  PlayEffect White
+  MinimapIcon 2 White Kite
+
+Show # My Good Item Level Belts (jewellery-my-good-ilevel/jewellery/3)
+  ItemLevel >= 81
+  Class == "Belts"
+  BaseType == "Golden Obi" "Utility Belt" "Stalking Belt" "Invoking Belt" "Sinew Belt" "Forking Belt"
+  Rarity == Normal
+
+#######################################################
+### Jewellery Highlight Rules
+#######################################################
+
+#######################################################
+### Cluster Jewel Base Rules
+#######################################################
+
+#######################################################
+### My Jewellery Rules
+#######################################################
+
+Show # My Regular Rare Amulets (jewellery-my-regular-rare/jewellery/2)
+  Class == "Amulets"
+  BaseType == "Gold Amulet" "Solar Amulet" "Dusk Amulet" "Gloam Amulet" "Penumbra Amulet" "Tenebrous Amulet" "Pearlescent Amulet" "Veridical Chain" "Lament Amulet" "Portent Amulet" "Absent Amulet" "Corona Amulet" "Distorted Amulet" "Twisted Amulet"
+  Rarity == Rare
+
+Show # My Regular Magic Amulets (jewellery-my-regular-magic/jewellery/2)
+  Class == "Amulets"
+  BaseType == "Gold Amulet" "Solar Amulet" "Dusk Amulet" "Gloam Amulet" "Penumbra Amulet" "Tenebrous Amulet" "Pearlescent Amulet" "Veridical Chain" "Lament Amulet" "Portent Amulet" "Absent Amulet" "Corona Amulet" "Distorted Amulet" "Twisted Amulet"
+  Rarity == Magic
+
+Show # My Regular Normal Amulets (jewellery-my-regular-normal/jewellery/2)
+  Class == "Amulets"
+  BaseType == "Gold Amulet" "Solar Amulet" "Dusk Amulet" "Gloam Amulet" "Penumbra Amulet" "Tenebrous Amulet" "Pearlescent Amulet" "Veridical Chain" "Lament Amulet" "Portent Amulet" "Absent Amulet" "Corona Amulet" "Distorted Amulet" "Twisted Amulet"
+  Rarity == Normal
+
+Show # My Regular Rare Rings (jewellery-my-regular-rare/jewellery/1)
+  Class == "Rings"
+  BaseType == "Gold Ring" "Prismatic Ring" "Amethyst Ring" "Dusk Ring" "Gloam Ring" "Penumbra Ring" "Tenebrous Ring" "Abyssal Signet" "Biostatic Ring" "Vitalic Ring" "Mnemonic Ring" "Kinetic Ring" "Oneiric Ring" "Grasping Ring"
+  Rarity == Rare
+
+Show # My Regular Magic Rings (jewellery-my-regular-magic/jewellery/1)
+  Class == "Rings"
+  BaseType == "Gold Ring" "Prismatic Ring" "Amethyst Ring" "Dusk Ring" "Gloam Ring" "Penumbra Ring" "Tenebrous Ring" "Abyssal Signet" "Biostatic Ring" "Vitalic Ring" "Mnemonic Ring" "Kinetic Ring" "Oneiric Ring" "Grasping Ring"
+  Rarity == Magic
+
+Show # My Regular Normal Rings (jewellery-my-regular-normal/jewellery/1)
+  Class == "Rings"
+  BaseType == "Gold Ring" "Prismatic Ring" "Amethyst Ring" "Dusk Ring" "Gloam Ring" "Penumbra Ring" "Tenebrous Ring" "Abyssal Signet" "Biostatic Ring" "Vitalic Ring" "Mnemonic Ring" "Kinetic Ring" "Oneiric Ring" "Grasping Ring"
+  Rarity == Normal
+
+Show # My Regular Rare Belts (jewellery-my-regular-rare/jewellery/3)
+  Class == "Belts"
+  BaseType == "Golden Obi" "Utility Belt" "Stalking Belt" "Invoking Belt" "Sinew Belt" "Forking Belt"
+  Rarity == Rare
+
+Show # My Regular Magic Belts (jewellery-my-regular-magic/jewellery/3)
+  Class == "Belts"
+  BaseType == "Golden Obi" "Utility Belt" "Stalking Belt" "Invoking Belt" "Sinew Belt" "Forking Belt"
+  Rarity == Magic
+
+Show # My Regular Normal Belts (jewellery-my-regular-normal/jewellery/3)
+  Class == "Belts"
+  BaseType == "Golden Obi" "Utility Belt" "Stalking Belt" "Invoking Belt" "Sinew Belt" "Forking Belt"
+  Rarity == Normal
+
+Show # My Regular Rare Jewels (jewels-my-rare/jewel/1)
+  Class == "Jewels"
+  BaseType == "Ruby"
+  Rarity == Rare
+  PlayEffect Yellow
+  MinimapIcon 2 Yellow Kite
+  PlayAlertSound 2 200
+
+Show # My Regular Magic Jewels (jewels-my-magic/jewel/1)
+  Class == "Jewels"
+  BaseType == "Ruby"
+  Rarity == Magic
+
+#######################################################
+### Other Jewellery Rules
+#######################################################
+
+Show # T5 Rare Unidentified Jewellery (jewellery-unidentified-tier-rare-t5)
+  UnidentifiedItemTier >= 5
+  Class == "Amulets" "Rings" "Belts"
+  Rarity == Rare
+  PlayEffect Orange
+  MinimapIcon 2 Orange Kite
+  PlayAlertSound 2 200
+
+Show # T3 Rare Unidentified Jewellery (jewellery-unidentified-tier-rare-t3)
+  UnidentifiedItemTier >= 3
+  Class == "Amulets" "Rings" "Belts"
+  Rarity == Rare
+
+Show # T4 Magic Unidentified Jewellery (jewellery-unidentified-tier-magic-t4)
+  UnidentifiedItemTier >= 4
+  Class == "Amulets" "Rings" "Belts"
+  Rarity == Magic
+
+#######################################################
+### Remaining Jewellery Rules
+#######################################################
+
+#######################################################
+### Gem Rules
+#######################################################
+
+#######################################################
+### Flask and Charm Rules
+#######################################################
+
+Show # High Item Level Charms (charms-high-ilevel)
+  ItemLevel >= 82
+  Class == "Charms"
+  BaseType == "Thawing Charm" "Silver Charm" "Golden Charm" "Staunching Charm" "Stone Charm"
+  Rarity == Normal
+
+Show # Quality Flasks (flasks-quality)
+  Quality >= 1
+  Class == "Life Flasks" "Mana Flasks"
+
+Show # Quality Charms (charms-quality)
+  Quality >= 1
+  Class == "Charms"
+
+Hide # Life and Mana Flasks - Lesser and Medium (flask-leveling-life-mana)
+  Class == "Life Flasks" "Mana Flasks"
+  BaseType "Lesser" "Medium"
+  Quality 0
+  Rarity <= Magic
+  AreaLevel >= 15
+
+Hide # Life and Mana Flasks - Grand and Greater (flask-leveling-life-mana)
+  Class == "Life Flasks" "Mana Flasks"
+  BaseType "Grand" "Greater"
+  Quality 0
+  Rarity <= Magic
+  AreaLevel >= 25
+
+Hide # Life and Mana Flasks - Giant (flask-leveling-life-mana)
+  Class == "Life Flasks" "Mana Flasks"
+  BaseType "Giant"
+  Quality 0
+  Rarity <= Magic
+  AreaLevel >= 32
+
+Hide # Life and Mana Flasks - Colossal (flask-leveling-life-mana)
+  Class == "Life Flasks" "Mana Flasks"
+  BaseType "Colossal"
+  Quality 0
+  Rarity <= Magic
+  AreaLevel >= 42
+
+Hide # Life and Mana Flasks - Gargantuan (flask-leveling-life-mana)
+  Class == "Life Flasks" "Mana Flasks"
+  BaseType "Gargantuan"
+  Quality 0
+  Rarity <= Magic
+  AreaLevel >= 52
+
+Hide # Life and Mana Flasks - Transcendent (flask-leveling-life-mana)
+  Class == "Life Flasks" "Mana Flasks"
+  BaseType "Transcendent"
+  Quality 0
+  Rarity <= Magic
+  AreaLevel >= 62
+
+Hide # Life and Mana Flasks - Ultimate Normal (flask-leveling-life-mana)
+  Class == "Life Flasks" "Mana Flasks"
+  BaseType "Ultimate"
+  Quality 0
+  Rarity Normal
+  AreaLevel >= 65
+
+Hide # Life and Mana Flasks - Ultimate < 10 Quality (flask-leveling-life-mana)
+  Class == "Life Flasks" "Mana Flasks"
+  BaseType "Ultimate"
+  Quality < 10
+  Rarity <= Magic
+  AreaLevel >= 70
+
+Hide # Life and Mana Flasks - Ultimate < 15 Quality (flask-leveling-life-mana)
+  Class == "Life Flasks" "Mana Flasks"
+  BaseType "Ultimate"
+  Quality < 15
+  Rarity <= Magic
+  AreaLevel >= 75
+
+Hide # Life and Mana Flasks - Ultimate < 20 Quality (flask-leveling-life-mana)
+  Class == "Life Flasks" "Mana Flasks"
+  BaseType "Ultimate"
+  Quality < 20
+  Rarity <= Magic
+  AreaLevel >= 80
+
+#######################################################
+### Various Rules
+#######################################################
+
+Show # Quest Items (quest-items)
+  Class == "Quest Items"
+  PlayEffect Green
+  MinimapIcon 2 Green Kite
+  PlayAlertSound 2 200
+
+#######################################################
+### Other Rules
+#######################################################
+
+Show # Relics (trial-relics)
+  Class == "Relics"
+  Rarity <= Magic
+  PlayEffect White
+  MinimapIcon 2 White Kite
+
+Show # Bronze Key (trial-bronze-key)
+  BaseType == "Bronze Key"
+  PlayEffect White
+  MinimapIcon 2 White Kite
+
+Show # Silver Key (trial-silver-key)
+  BaseType == "Silver Key"
+  PlayEffect Yellow
+  MinimapIcon 2 Yellow Kite
+  PlayAlertSound 2 200
+
+Show # Gold Key (trial-gold-key)
+  BaseType == "Gold Key"
+  PlayEffect Orange
+  MinimapIcon 2 Orange Kite
+  PlayAlertSound 2 200
+
+#######################################################
+### Tiered Currency Rules
+#######################################################
+
+#######################################################
+### Currency
+#######################################################
+
+Show # S-Tier Currency (currency)
+  Class == "Stackable Currency"
+  BaseType == "Greater Chaos Orb" "Perfect Chaos Orb" "Mirror of Kalandra" "Hinekora's Lock" "Perfect Exalted Orb" "Perfect Jeweller's Orb" "Divine Orb" "Albino Rhoa Feather" "Architect's Orb" "Crystallised Corruption" "Core Destabiliser" "Ancient Infuser" "Vaal Cultivation Orb" "Orb of Extraction" "Orb of Annulment" "Fracturing Orb" "Vaal Blacksmith's Infuser" "Vaal Arcanist's Infuser" "Vaal Catalysing Infuser" "Vaal Armourer's Infuser" "Shattered Triskelion" "Medved's Crest of the Circle" "Vorana's Crest of the Scythe" "Uhtred's Crest of the Chalice" "Olroth's Crest of the Sun" "Cryptic Key"
+  PlayEffect Purple
+  MinimapIcon 1 Purple Circle
+  SetTextColor 79 0 122 255
+  SetBackgroundColor 237 233 222 230
+  SetBorderColor 79 0 122 255
+  SetFontSize 37
+  PlayAlertSound 6 300
+
+Show # Large Stacks of A-Tier Currency (currency-large-stacks)
+  StackSize >= 10
+  Class == "Stackable Currency"
+  BaseType == "Exceptional Verisium"
+  PlayEffect Purple
+  MinimapIcon 1 Purple Circle
+  SetTextColor 79 0 122 255
+  SetBackgroundColor 237 233 222 230
+  SetBorderColor 79 0 122 255
+  SetFontSize 37
+  PlayAlertSound 6 300
+
+Show # Small Stacks of A-Tier Currency (currency-small-stacks)
+  StackSize >= 3
+  Class == "Stackable Currency"
+  BaseType == "Exceptional Verisium"
+  PlayEffect Purple
+  MinimapIcon 1 Purple Circle
+  SetTextColor 79 0 122 255
+  SetBackgroundColor 237 233 222 230
+  SetBorderColor 79 0 122 255
+  SetFontSize 37
+  PlayAlertSound 6 300
+
+Show # A-Tier Currency (currency)
+  Class == "Stackable Currency"
+  BaseType == "Chaos Orb" "Orb of Chance" "Perfect Orb of Transmutation" "Greater Exalted Orb" "Perfect Regal Orb" "Perfect Orb of Augmentation" "Greater Jeweller's Orb" "Exceptional Verisium"
+  PlayEffect Red
+  MinimapIcon 1 Red Circle
+  SetTextColor 153 0 0 255
+  SetBackgroundColor 237 233 222 230
+  SetBorderColor 153 0 0 255
+  SetFontSize 37
+  PlayAlertSound 6 300
+
+Show # B-Tier Currency (currency)
+  Class == "Stackable Currency"
+  BaseType == "Arcanist's Etcher" "Armourer's Scrap" "Orb of Alchemy" "Greater Orb of Transmutation" "Exalted Orb" "Greater Regal Orb" "Greater Orb of Augmentation" "Glassblower's Bauble" "Gemcutter's Prism" "Lesser Jeweller's Orb" "Artificer's Orb" "Vaal Orb"
+  PlayEffect Orange
+  MinimapIcon 2 Orange Circle
+  SetTextColor 123 67 11 255
+  SetBackgroundColor 237 233 222 230
+  SetBorderColor 123 67 11 255
+  SetFontSize 37
+  PlayAlertSound 2 200
+
+Show # C-Tier Currency (currency)
+  Class == "Stackable Currency"
+  BaseType == "Blacksmith's Whetstone" "Orb of Transmutation" "Regal Orb" "Chance Shard"
+  PlayEffect Yellow
+  MinimapIcon 2 Yellow Circle
+  PlayAlertSound 2 200
+
+Show # D-Tier Currency (currency)
+  Class == "Stackable Currency"
+  BaseType == "Orb of Augmentation" "Artificer's Shard"
+  PlayEffect White
+  MinimapIcon 2 White Circle
+
+Show # E-Tier Currency (currency)
+  Class == "Stackable Currency"
+  BaseType == "Scroll of Wisdom" "Regal Shard"
+
+Hide # F-Tier Currency (currency)
+  Class == "Stackable Currency"
+  BaseType == "Transmutation Shard"
+  DisableDropSound
+
+#######################################################
+### Abyssal Eyes
+#######################################################
+
+Show # S-Tier Augment (currency)
+  Class == "Augment"
+  BaseType == "Amanamu's Gaze" "Tecrod's Gaze" "Kurgal's Gaze"
+  PlayEffect Purple
+  MinimapIcon 1 Purple Circle
+  SetTextColor 79 0 122 255
+  SetBackgroundColor 237 233 222 230
+  SetBorderColor 79 0 122 255
+  SetFontSize 37
+  PlayAlertSound 6 300
+
+Show # A-Tier Augment (currency)
+  Class == "Augment"
+  BaseType == "Ulaman's Gaze"
+  PlayEffect Red
+  MinimapIcon 1 Red Circle
+  SetTextColor 153 0 0 255
+  SetBackgroundColor 237 233 222 230
+  SetBorderColor 153 0 0 255
+  SetFontSize 37
+  PlayAlertSound 6 300
+
+#######################################################
+### Alloys
+#######################################################
+
+Show # A-Tier Alloys (currency)
+  Class == "Stackable Currency"
+  BaseType == "Runic Alloy" "Adaptive Alloy" "Protective Alloy" "Expansive Alloy" "Swift Alloy" "Cyclonic Alloy" "Prismatic Alloy" "Mystic Alloy" "Sovereign Alloy" "Celestial Alloy" "Transcendent Alloy" "The Runebinder's Alloy" "The Runefather's Alloy"
+  PlayEffect Red
+  MinimapIcon 1 Red Circle
+  SetTextColor 153 0 0 255
+  SetBackgroundColor 237 233 222 230
+  SetBorderColor 153 0 0 255
+  SetFontSize 37
+  PlayAlertSound 6 300
+
+#######################################################
+### Ancient Augments
+#######################################################
+
+Show # S-Tier Augment (currency)
+  Class == "Augment"
+  BaseType == "Raven-Touched Shard" "Emergent Vigour" "Emergent Possibility" "Emergent Protection" "Emergent Instinct" "Carved Cunning" "Carved Majesty" "Carved Mischief" "Carved Tenacity"
+  PlayEffect Purple
+  MinimapIcon 1 Purple Circle
+  SetTextColor 79 0 122 255
+  SetBackgroundColor 237 233 222 230
+  SetBorderColor 79 0 122 255
+  SetFontSize 37
+  PlayAlertSound 6 300
+
+#######################################################
+### Ancient Bones
+#######################################################
+
+Show # S-Tier Ancient Bones (currency)
+  Class == "Stackable Currency"
+  BaseType == "Ancient Jawbone" "Ancient Rib" "Preserved Collarbone" "Ancient Collarbone" "Preserved Cranium" "Altered Collarbone"
+  PlayEffect Purple
+  MinimapIcon 1 Purple Circle
+  SetTextColor 79 0 122 255
+  SetBackgroundColor 237 233 222 230
+  SetBorderColor 79 0 122 255
+  SetFontSize 37
+  PlayAlertSound 6 300
+
+Show # A-Tier Ancient Bones (currency)
+  Class == "Stackable Currency"
+  BaseType == "Preserved Rib"
+  PlayEffect Red
+  MinimapIcon 1 Red Circle
+  SetTextColor 153 0 0 255
+  SetBackgroundColor 237 233 222 230
+  SetBorderColor 153 0 0 255
+  SetFontSize 37
+  PlayAlertSound 6 300
+
+Show # B-Tier Ancient Bones (currency)
+  Class == "Stackable Currency"
+  BaseType == "Gnawed Jawbone" "Preserved Jawbone" "Gnawed Rib" "Gnawed Collarbone"
+  PlayEffect Orange
+  MinimapIcon 2 Orange Circle
+  SetTextColor 123 67 11 255
+  SetBackgroundColor 237 233 222 230
+  SetBorderColor 123 67 11 255
+  SetFontSize 37
+  PlayAlertSound 2 200
+
+#######################################################
+### Ancient Runes
+#######################################################
+
+Show # S-Tier Augment (currency)
+  Class == "Augment"
+  BaseType == "Ancient Rune of Splinters" "Ancient Rune of Dueling" "Ancient Rune of the Titan" "Ancient Rune of Shattering" "Ancient Rune of Prowess" "Ancient Rune of Control" "Ancient Rune of Discovery" "Ancient Rune of Decay" "Ancient Rune of Witchcraft" "Ancient Rune of the Horde" "Ancient Rune of Animosity" "Ancient Rune of Detonation" "Ancient Rune of Retaliation"
+  PlayEffect Purple
+  MinimapIcon 1 Purple Circle
+  SetTextColor 79 0 122 255
+  SetBackgroundColor 237 233 222 230
+  SetBorderColor 79 0 122 255
+  SetFontSize 37
+  PlayAlertSound 6 300
+
+#######################################################
+### Breach
+#######################################################
+
+Show # S-Tier Breachstones (currency)
+  Class == "Breachstones"
+  BaseType == "Breachstone"
+  PlayEffect Purple
+  MinimapIcon 1 Purple Circle
+  SetTextColor 79 0 122 255
+  SetBackgroundColor 237 233 222 230
+  SetBorderColor 79 0 122 255
+  SetFontSize 37
+  PlayAlertSound 6 300
+
+Show # S-Tier Breach (currency)
+  Class == "Stackable Currency"
+  BaseType == "Neural Catalyst" "Sibilant Catalyst" "Refined Reaver Catalyst"
+  PlayEffect Purple
+  MinimapIcon 1 Purple Circle
+  SetTextColor 79 0 122 255
+  SetBackgroundColor 237 233 222 230
+  SetBorderColor 79 0 122 255
+  SetFontSize 37
+  PlayAlertSound 6 300
+
+Show # A-Tier Breach (currency)
+  Class == "Stackable Currency"
+  BaseType == "Xoph's Catalyst" "Tul's Catalyst" "Esh's Catalyst" "Reaver Catalyst" "Skittering Catalyst" "Refined Flesh Catalyst" "Refined Neural Catalyst" "Refined Carapace Catalyst" "Refined Uul-Netol's Catalyst" "Refined Tul's Catalyst" "Refined Esh's Catalyst" "Refined Chayula's Catalyst" "Refined Sibilant Catalyst" "Refined Skittering Catalyst"
+  PlayEffect Red
+  MinimapIcon 1 Red Circle
+  SetTextColor 153 0 0 255
+  SetBackgroundColor 237 233 222 230
+  SetBorderColor 153 0 0 255
+  SetFontSize 37
+  PlayAlertSound 6 300
+
+Show # Large Stacks of B-Tier Breach (currency-large-stacks)
+  StackSize >= 10
+  Class == "Stackable Currency"
+  BaseType == "Breach Splinter"
+  PlayEffect Purple
+  MinimapIcon 1 Purple Circle
+  SetTextColor 79 0 122 255
+  SetBackgroundColor 237 233 222 230
+  SetBorderColor 79 0 122 255
+  SetFontSize 37
+  PlayAlertSound 6 300
+
+Show # Small Stacks of B-Tier Breach (currency-small-stacks)
+  StackSize >= 3
+  Class == "Stackable Currency"
+  BaseType == "Breach Splinter"
+  PlayEffect Red
+  MinimapIcon 1 Red Circle
+  SetTextColor 153 0 0 255
+  SetBackgroundColor 237 233 222 230
+  SetBorderColor 153 0 0 255
+  SetFontSize 37
+  PlayAlertSound 6 300
+
+Show # B-Tier Breach (currency)
+  Class == "Stackable Currency"
+  BaseType == "Flesh Catalyst" "Carapace Catalyst" "Uul-Netol's Catalyst" "Chayula's Catalyst" "Adaptive Catalyst" "Refined Xoph's Catalyst" "Refined Adaptive Catalyst" "Breach Splinter"
+  PlayEffect Orange
+  MinimapIcon 2 Orange Circle
+  SetTextColor 123 67 11 255
+  SetBackgroundColor 237 233 222 230
+  SetBorderColor 123 67 11 255
+  SetFontSize 37
+  PlayAlertSound 2 200
+
+#######################################################
+### Delirium
+#######################################################
+
+Show # S-Tier Delirium (currency)
+  Class == "Stackable Currency"
+  BaseType == "Concentrated Liquid Fear" "Concentrated Liquid Suffering" "Concentrated Liquid Isolation" "Ancient Liquid Paranoia" "Ancient Liquid Envy" "Ancient Liquid Disgust" "Ancient Liquid Despair" "Ancient Concentrated Liquid Fear" "Ancient Concentrated Liquid Suffering" "Ancient Concentrated Liquid Isolation" "Potent Liquid Melancholy" "Potent Liquid Ferocity" "Potent Liquid Contempt" "Ancient Potent Liquid Melancholy" "Ancient Potent Liquid Ferocity" "Ancient Potent Liquid Contempt"
+  PlayEffect Purple
+  MinimapIcon 1 Purple Circle
+  SetTextColor 79 0 122 255
+  SetBackgroundColor 237 233 222 230
+  SetBorderColor 79 0 122 255
+  SetFontSize 37
+  PlayAlertSound 6 300
+
+Show # S-Tier Map Fragments (currency)
+  Class == "Map Fragments"
+  BaseType == "Simulacrum"
+  PlayEffect Purple
+  MinimapIcon 1 Purple Circle
+  SetTextColor 79 0 122 255
+  SetBackgroundColor 237 233 222 230
+  SetBorderColor 79 0 122 255
+  SetFontSize 37
+  PlayAlertSound 6 300
+
+Show # A-Tier Delirium (currency)
+  Class == "Stackable Currency"
+  BaseType == "Liquid Disgust" "Liquid Despair" "Ancient Diluted Liquid Ire" "Ancient Diluted Liquid Guilt" "Ancient Diluted Liquid Greed"
+  PlayEffect Red
+  MinimapIcon 1 Red Circle
+  SetTextColor 153 0 0 255
+  SetBackgroundColor 237 233 222 230
+  SetBorderColor 153 0 0 255
+  SetFontSize 37
+  PlayAlertSound 6 300
+
+Show # Large Stacks of B-Tier Delirium (currency-large-stacks)
+  StackSize >= 10
+  Class == "Stackable Currency"
+  BaseType == "Simulacrum Splinter"
+  PlayEffect Purple
+  MinimapIcon 1 Purple Circle
+  SetTextColor 79 0 122 255
+  SetBackgroundColor 237 233 222 230
+  SetBorderColor 79 0 122 255
+  SetFontSize 37
+  PlayAlertSound 6 300
+
+Show # Small Stacks of B-Tier Delirium (currency-small-stacks)
+  StackSize >= 3
+  Class == "Stackable Currency"
+  BaseType == "Simulacrum Splinter"
+  PlayEffect Red
+  MinimapIcon 1 Red Circle
+  SetTextColor 153 0 0 255
+  SetBackgroundColor 237 233 222 230
+  SetBorderColor 153 0 0 255
+  SetFontSize 37
+  PlayAlertSound 6 300
+
+Show # B-Tier Delirium (currency)
+  Class == "Stackable Currency"
+  BaseType == "Liquid Paranoia" "Liquid Envy" "Simulacrum Splinter"
+  PlayEffect Orange
+  MinimapIcon 2 Orange Circle
+  SetTextColor 123 67 11 255
+  SetBackgroundColor 237 233 222 230
+  SetBorderColor 123 67 11 255
+  SetFontSize 37
+  PlayAlertSound 2 200
+
+Show # Large Stacks of C-Tier Delirium (currency-large-stacks)
+  StackSize >= 10
+  Class == "Stackable Currency"
+  BaseType == "Diluted Liquid Ire" "Diluted Liquid Guilt" "Diluted Liquid Greed"
+  PlayEffect Red
+  MinimapIcon 1 Red Circle
+  SetTextColor 153 0 0 255
+  SetBackgroundColor 237 233 222 230
+  SetBorderColor 153 0 0 255
+  SetFontSize 37
+  PlayAlertSound 6 300
+
+Show # Small Stacks of C-Tier Delirium (currency-small-stacks)
+  StackSize >= 3
+  Class == "Stackable Currency"
+  BaseType == "Diluted Liquid Ire" "Diluted Liquid Guilt" "Diluted Liquid Greed"
+  PlayEffect Orange
+  MinimapIcon 2 Orange Circle
+  SetTextColor 123 67 11 255
+  SetBackgroundColor 237 233 222 230
+  SetBorderColor 123 67 11 255
+  SetFontSize 37
+  PlayAlertSound 2 200
+
+Show # C-Tier Delirium (currency)
+  Class == "Stackable Currency"
+  BaseType == "Diluted Liquid Ire" "Diluted Liquid Guilt" "Diluted Liquid Greed"
+  PlayEffect Yellow
+  MinimapIcon 2 Yellow Circle
+  PlayAlertSound 2 200
+
+#######################################################
+### Essences
+#######################################################
+
+Show # S-Tier Essences (currency)
+  Class == "Stackable Currency"
+  BaseType == "Perfect Essence of Battle" "Perfect Essence of Haste" "Essence of Hysteria" "Essence of Delirium" "Essence of Horror" "Greater Essence of Opulence"
+  PlayEffect Purple
+  MinimapIcon 1 Purple Circle
+  SetTextColor 79 0 122 255
+  SetBackgroundColor 237 233 222 230
+  SetBorderColor 79 0 122 255
+  SetFontSize 37
+  PlayAlertSound 6 300
+
+Show # A-Tier Essences (currency)
+  Class == "Stackable Currency"
+  BaseType == "Greater Essence of Abrasion" "Greater Essence of Electricity" "Greater Essence of Ruin" "Greater Essence of Battle" "Greater Essence of Haste" "Perfect Essence of the Mind" "Perfect Essence of Enhancement" "Perfect Essence of Abrasion" "Perfect Essence of Electricity" "Perfect Essence of Sorcery" "Greater Essence of Seeking" "Essence of Insanity" "Essence of the Abyss" "Greater Essence of Thawing" "Perfect Essence of Alacrity" "Essence of Opulence" "Essence of Command" "Essence of the Breach"
+  PlayEffect Red
+  MinimapIcon 1 Red Circle
+  SetTextColor 153 0 0 255
+  SetBackgroundColor 237 233 222 230
+  SetBorderColor 153 0 0 255
+  SetFontSize 37
+  PlayAlertSound 6 300
+
+Show # B-Tier Essences (currency)
+  Class == "Stackable Currency"
+  BaseType == "Lesser Essence of the Body" "Lesser Essence of the Mind" "Lesser Essence of Enhancement" "Lesser Essence of Abrasion" "Lesser Essence of Flames" "Lesser Essence of Ice" "Lesser Essence of Electricity" "Lesser Essence of Ruin" "Lesser Essence of Battle" "Lesser Essence of Sorcery" "Lesser Essence of Haste" "Lesser Essence of the Infinite" "Essence of the Body" "Essence of the Mind" "Essence of Enhancement" "Essence of Abrasion" "Essence of Flames" "Essence of Ice" "Essence of Electricity" "Essence of Ruin" "Essence of Battle" "Essence of Sorcery" "Essence of Haste" "Essence of the Infinite" "Greater Essence of the Body" "Greater Essence of the Mind" "Greater Essence of Enhancement" "Greater Essence of Flames" "Greater Essence of Ice" "Greater Essence of Sorcery" "Greater Essence of the Infinite" "Perfect Essence of the Body" "Perfect Essence of Flames" "Perfect Essence of Ice" "Perfect Essence of Ruin" "Perfect Essence of the Infinite" "Lesser Essence of Seeking" "Essence of Seeking" "Perfect Essence of Seeking" "Lesser Essence of Insulation" "Essence of Insulation" "Greater Essence of Insulation" "Perfect Essence of Insulation" "Lesser Essence of Thawing" "Essence of Thawing" "Perfect Essence of Thawing" "Lesser Essence of Grounding" "Essence of Grounding" "Greater Essence of Grounding" "Perfect Essence of Grounding" "Lesser Essence of Alacrity" "Essence of Alacrity" "Greater Essence of Alacrity" "Lesser Essence of Opulence" "Perfect Essence of Opulence" "Lesser Essence of Command" "Greater Essence of Command" "Perfect Essence of Command"
+  PlayEffect Orange
+  MinimapIcon 2 Orange Circle
+  SetTextColor 123 67 11 255
+  SetBackgroundColor 237 233 222 230
+  SetBorderColor 123 67 11 255
+  SetFontSize 37
+  PlayAlertSound 2 200
+
+#######################################################
+### Expedition
+#######################################################
+
+Show # S-Tier Expedition Logbook (currency)
+  Class == "Expedition Logbook"
+  BaseType == "Expedition Logbook"
+  PlayEffect Purple
+  MinimapIcon 1 Purple Circle
+  SetTextColor 79 0 122 255
+  SetBackgroundColor 237 233 222 230
+  SetBorderColor 79 0 122 255
+  SetFontSize 37
+  PlayAlertSound 6 300
+
+#######################################################
+### Fluxes
+#######################################################
+
+Show # S-Tier Fluxes (currency)
+  Class == "Stackable Currency"
+  BaseType == "Thaumaturgic Flux (Level 19)" "Thaumaturgic Flux (Level 20)"
+  PlayEffect Purple
+  MinimapIcon 1 Purple Circle
+  SetTextColor 79 0 122 255
+  SetBackgroundColor 237 233 222 230
+  SetBorderColor 79 0 122 255
+  SetFontSize 37
+  PlayAlertSound 6 300
+
+Show # A-Tier Fluxes (currency)
+  Class == "Stackable Currency"
+  BaseType == "Blazing Flux" "Chilling Flux" "Crackling Flux" "Void Flux" "Thaumaturgic Flux (Level 18)"
+  PlayEffect Red
+  MinimapIcon 1 Red Circle
+  SetTextColor 153 0 0 255
+  SetBackgroundColor 237 233 222 230
+  SetBorderColor 153 0 0 255
+  SetFontSize 37
+  PlayAlertSound 6 300
+
+Show # B-Tier Fluxes (currency)
+  Class == "Stackable Currency"
+  BaseType == "Thaumaturgic Flux (Level 5)" "Thaumaturgic Flux (Level 6)" "Thaumaturgic Flux (Level 7)" "Thaumaturgic Flux (Level 8)" "Thaumaturgic Flux (Level 9)" "Thaumaturgic Flux (Level 10)" "Thaumaturgic Flux (Level 11)" "Thaumaturgic Flux (Level 12)" "Thaumaturgic Flux (Level 13)" "Thaumaturgic Flux (Level 14)" "Thaumaturgic Flux (Level 15)" "Thaumaturgic Flux (Level 16)" "Thaumaturgic Flux (Level 17)"
+  PlayEffect Orange
+  MinimapIcon 2 Orange Circle
+  SetTextColor 123 67 11 255
+  SetBackgroundColor 237 233 222 230
+  SetBorderColor 123 67 11 255
+  SetFontSize 37
+  PlayAlertSound 2 200
+
+#######################################################
+### Idols
+#######################################################
+
+Show # S-Tier Augment (currency)
+  Class == "Augment"
+  BaseType == "Idol of Sirrius" "Idol of Eeshta" "Idol of Ralakesh" "Rabbit Idol" "Fox Idol" "Idol of Greust" "Idol of Yeena" "Idol of Eramir" "Idol of Oak" "Idol of Alira" "Idol of Kraityn" "Idol of Silk" "Idol of the Sycophant" "Idol of the Martyr" "Idol of the Pharisee" "Panther Idol" "Hawk Idol" "Stoat Idol"
+  PlayEffect Purple
+  MinimapIcon 1 Purple Circle
+  SetTextColor 79 0 122 255
+  SetBackgroundColor 237 233 222 230
+  SetBorderColor 79 0 122 255
+  SetFontSize 37
+  PlayAlertSound 6 300
+
+Show # A-Tier Augment (currency)
+  Class == "Augment"
+  BaseType == "Idol of Thruldana" "Idol of Grold" "Idol of Egrin" "Idol of Maxarius" "Primate Idol" "Owl Idol" "Bear Idol"
+  PlayEffect Red
+  MinimapIcon 1 Red Circle
+  SetTextColor 153 0 0 255
+  SetBackgroundColor 237 233 222 230
+  SetBorderColor 153 0 0 255
+  SetFontSize 37
+  PlayAlertSound 6 300
+
+Show # B-Tier Augment (currency)
+  Class == "Augment"
+  BaseType == "Snake Idol" "Cat Idol" "Wolf Idol" "Stag Idol" "Boar Idol" "Ox Idol"
+  PlayEffect Orange
+  MinimapIcon 2 Orange Circle
+  SetTextColor 123 67 11 255
+  SetBackgroundColor 237 233 222 230
+  SetBorderColor 123 67 11 255
+  SetFontSize 37
+  PlayAlertSound 2 200
+
+#######################################################
+### Incubators
+#######################################################
+
+Show # A-Tier Incubators (currency)
+  Class == "Incubators"
+  BaseType == "Vaal Siphoner"
+  PlayEffect Red
+  MinimapIcon 1 Red Circle
+  SetTextColor 153 0 0 255
+  SetBackgroundColor 237 233 222 230
+  SetBorderColor 153 0 0 255
+  SetFontSize 37
+  PlayAlertSound 6 300
+
+#######################################################
+### Kalguuran Skill Gems
+#######################################################
+
+Show # S-Tier Skill Gems (currency)
+  Class == "Skill Gems"
+  BaseType == "Animus Exchange" "Animus Splinters" "Bitter Dead" "Conductive Runes" "Detonate Living" "Eternal March" "Explosive Transmutation" "Fragments of the Past" "Frostflame Nova" "Grim Pillars" "Hollow Shell" "Leylines" "Powered by Verisium" "Rain of Blades" "Refutation" "Remnants of Kalguur" "Repulsion" "Runic Reprieve" "Skyfall" "Triskelion Cascade" "Verisium Manifestations" "Voltaic Barrier" "Wardbound Minions"
+  PlayEffect Purple
+  MinimapIcon 1 Purple Circle
+  SetTextColor 79 0 122 255
+  SetBackgroundColor 237 233 222 230
+  SetBorderColor 79 0 122 255
+  SetFontSize 37
+  PlayAlertSound 6 300
+
+#######################################################
+### Kalguuran Support Gems
+#######################################################
+
+Show # S-Tier Support Gems (currency)
+  Class == "Support Gems"
+  BaseType == "Concussive Runes" "Fist of Kalguur" "Healing Runes" "Runeforged Blades" "Runic Extraction" "Runic Infusion" "Scouring Flame"
+  PlayEffect Purple
+  MinimapIcon 1 Purple Circle
+  SetTextColor 79 0 122 255
+  SetBackgroundColor 237 233 222 230
+  SetBorderColor 79 0 122 255
+  SetFontSize 37
+  PlayAlertSound 6 300
+
+#######################################################
+### Legacy Runes
+#######################################################
+
+Show # S-Tier Augment (currency)
+  Class == "Augment"
+  BaseType == "Legacy of Bramblejack" "Legacy of Blackbraid" "Legacy of Edyrns Tusks" "Legacy of Kingsguard" "Legacy of Bristleboar" "Legacy of Foxshade" "Legacy of Ashrend" "Legacy of Briskwrap" "Legacy of The Unleashed" "Legacy of Horns of Bynden" "Legacy of Wings of Caelyn" "Legacy of Ezomyte Peak" "Legacy of Deidbell" "Legacy of Elevore" "Legacy of Starkonja's Head" "Legacy of Crown of Thorns" "Legacy of Greymake" "Legacy of Erian's Cobble" "Legacy of The Smiling Knight" "Legacy of The Vile Knight" "Legacy of Northpaw" "Legacy of Candlemaker" "Legacy of Deathblow" "Legacy of Legionstride" "Legacy of Trampletoe" "Legacy of Briarpatch" "Legacy of Bushwhack" "Legacy of Wanderlust" "Legacy of The Knight-errant" "Legacy of Obern's Bastion" "Legacy of Dionadair" "Legacy of Wulfsbane" "Legacy of Chernobog's Pillar" "Legacy of Alkem Eira" "Legacy of Oaksworn" "Legacy of Dunkelhalt" "Legacy of Rondel de Ezo" "Legacy of Brynhand's Mark" "Legacy of Trenchtimbre" "Legacy of Mjölner" "Legacy of Twisted Empyrean" "Legacy of Hoghunt" "Legacy of Hrimnor's Hymn" "Legacy of Brain Rattler" "Legacy of Lifesprig" "Legacy of Duality" "Legacy of Tyranny's Grip" "Legacy of The Sentry" "Legacy of Adonia's Ego" "Legacy of Cursecarver" "Legacy of Dusk Vigil" "Legacy of The Blood Thorn" "Legacy of Quill Rain" "Legacy of Ironbound" "Legacy of Amor Mandragora" "Legacy of Spiteful Floret" "Legacy of Svalinn" "Legacy of Keeper of the Arc" "Legacy of Olrovasara" "Legacy of A Worthy Foe" "Legacy of Serle's Grit" "Legacy of Runeseeker's Call" "Legacy of Facebreaker"
+  PlayEffect Purple
+  MinimapIcon 1 Purple Circle
+  SetTextColor 79 0 122 255
+  SetBackgroundColor 237 233 222 230
+  SetBorderColor 79 0 122 255
+  SetFontSize 37
+  PlayAlertSound 6 300
+
+#######################################################
+### Lineage Gems
+#######################################################
+
+Show # S-Tier Support Gems (currency)
+  Class == "Support Gems"
+  BaseType == "Atalui's Bloodletting" "Ahn's Citadel" "Brutus' Brain" "Tecrod's Revenge" "Doedre's Undoing" "Ratha's Assault" "Arjun's Medal" "Sione's Temper" "Ixchel's Torment" "Dialla's Desire" "Xoph's Pyre" "Esh's Radiance" "Tul's Stillness" "Uul-Netol's Embrace" "Rakiata's Flow" "Rigwald's Ferocity" "Uhtred's Exodus" "Uhtred's Omen" "Uhtred's Augury" "Atziri's Allure" "Garukhan's Resolve" "Kulemak's Dominion" "Amanamu's Tithe" "Arbiter's Ignition" "Atziri's Communion" "Dreamer's Knell" "Khatal's Rejuvenation" "Atziri's Call" "Hayoxi's Fulmination" "Atziri's Impatience" "Zarokh's Revolt" "Zerphi's Infamy" "Helbrym's Hide" "Eonyr's Thunder" "Tangmazu's Thurible" "Catha's Brilliance" "Mórrigan's Insight" "Arbiter's Reach" "Seraph's Heart" "Trickster's Shard" "Esh's Prowess" "Tul's Avalanche" "Breachlord's Amalgam" "Vruun's Aftermath" "Vruun's Inevitability" "Uhtred's Rite" "Uhtred's Constellation" "Medved's Felling" "Vorana's Siege" "Styrn's Mountain" "Styrn's Ferocity" "Olroth's Conviction" "Olroth's Hubris" "Prototype Seventeen" "Her Declaration"
+  PlayEffect Purple
+  MinimapIcon 1 Purple Circle
+  SetTextColor 79 0 122 255
+  SetBackgroundColor 237 233 222 230
+  SetBorderColor 79 0 122 255
+  SetFontSize 37
+  PlayAlertSound 6 300
+
+Show # A-Tier Support Gems (currency)
+  Class == "Support Gems"
+  BaseType == "Einhar's Beastrite" "Vilenta's Propulsion" "Uruk's Smelting" "Ailith's Chimes" "Kaom's Madness" "Romira's Requital" "Dominus' Grasp" "Kalisa's Crescendo" "Zarokh's Refrain" "Kurgal's Leash" "Arakaali's Lust" "Xibaqua's Rending" "Oisín's Oath" "Tasalio's Rhythm" "Guatelitzi's Ablation" "Morgana's Tempest" "Bhatair's Vengeance" "Cirel's Cultivation"
+  PlayEffect Red
+  MinimapIcon 1 Red Circle
+  SetTextColor 153 0 0 255
+  SetBackgroundColor 237 233 222 230
+  SetBorderColor 153 0 0 255
+  SetFontSize 37
+  PlayAlertSound 6 300
+
+Show # B-Tier Support Gems (currency)
+  Class == "Support Gems"
+  BaseType == "Paquate's Pact" "Tawhoa's Tending" "Daresso's Passion" "Tacati's Ire" "Varashta's Blessing"
+  PlayEffect Orange
+  MinimapIcon 2 Orange Circle
+  SetTextColor 123 67 11 255
+  SetBackgroundColor 237 233 222 230
+  SetBorderColor 123 67 11 255
+  SetFontSize 37
+  PlayAlertSound 2 200
+
+#######################################################
+### Lineage Runes
+#######################################################
+
+Show # S-Tier Augment (currency)
+  Class == "Augment"
+  BaseType == "Hedgewitch Assandra's Rune of Wisdom" "Saqawal's Rune of the Sky" "Farrul's Rune of the Chase" "Saqawal's Rune of Memory" "Courtesan Mannan's Rune of Cruelty" "Countess Seske's Rune of Archery"
+  PlayEffect Purple
+  MinimapIcon 1 Purple Circle
+  SetTextColor 79 0 122 255
+  SetBackgroundColor 237 233 222 230
+  SetBorderColor 79 0 122 255
+  SetFontSize 37
+  PlayAlertSound 6 300
+
+Show # A-Tier Augment (currency)
+  Class == "Augment"
+  BaseType == "Fenumus' Rune of Agony" "Farrul's Rune of the Hunt" "Thane Grannell's Rune of Mastery" "Fenumus' Rune of Spinning" "Thane Girt's Rune of Wildness" "Thane Myrk's Rune of Summer" "Thane Leld's Rune of Spring" "The Greatwolf's Rune of Claws" "The Greatwolf's Rune of Willpower"
+  PlayEffect Red
+  MinimapIcon 1 Red Circle
+  SetTextColor 153 0 0 255
+  SetBackgroundColor 237 233 222 230
+  SetBorderColor 153 0 0 255
+  SetFontSize 37
+  PlayAlertSound 6 300
+
+Show # B-Tier Augment (currency)
+  Class == "Augment"
+  BaseType == "Farrul's Rune of Grace" "Craiceann's Rune of Warding" "Saqawal's Rune of Erosion" "Craiceann's Rune of Recovery" "Fenumus' Rune of Draining" "Lady Hestra's Rune of Winter"
+  PlayEffect Orange
+  MinimapIcon 2 Orange Circle
+  SetTextColor 123 67 11 255
+  SetBackgroundColor 237 233 222 230
+  SetBorderColor 123 67 11 255
+  SetFontSize 37
+  PlayAlertSound 2 200
+
+#######################################################
+### Map Fragments
+#######################################################
+
+Show # S-Tier Map Fragments (currency)
+  Class == "Map Fragments"
+  BaseType == "Cowardly Fate" "Deadly Fate" "Victorious Fate" "Kulemak's Invitation" "An Audience with the King" "The Triskelion Reforged" "Head of the King" "Breachlord Sac" "Raven's Reflection"
+  PlayEffect Purple
+  MinimapIcon 1 Purple Circle
+  SetTextColor 79 0 122 255
+  SetBackgroundColor 237 233 222 230
+  SetBorderColor 79 0 122 255
+  SetFontSize 37
+  PlayAlertSound 6 300
+
+Show # S-Tier Pinnacle Keys (currency)
+  Class == "Pinnacle Keys"
+  BaseType == "Ancient Crisis Fragment" "Faded Crisis Fragment" "Weathered Crisis Fragment" "Call of the Shadows"
+  PlayEffect Purple
+  MinimapIcon 1 Purple Circle
+  SetTextColor 79 0 122 255
+  SetBackgroundColor 237 233 222 230
+  SetBorderColor 79 0 122 255
+  SetFontSize 37
+  PlayAlertSound 6 300
+
+Show # C-Tier Trial Coins (currency)
+  Class == "Trial Coins"
+  BaseType == "Djinn Barya"
+  PlayEffect Yellow
+  MinimapIcon 2 Yellow Circle
+  PlayAlertSound 2 200
+
+Show # C-Tier Inscribed Ultimatum (currency)
+  Class == "Inscribed Ultimatum"
+  BaseType == "Inscribed Ultimatum"
+  PlayEffect Yellow
+  MinimapIcon 2 Yellow Circle
+  PlayAlertSound 2 200
+
+#######################################################
+### Megalith Runes
+#######################################################
+
+Show # S-Tier Augment (currency)
+  Class == "Augment"
+  BaseType == "Greater Rune of Alacrity"
+  PlayEffect Purple
+  MinimapIcon 1 Purple Circle
+  SetTextColor 79 0 122 255
+  SetBackgroundColor 237 233 222 230
+  SetBorderColor 79 0 122 255
+  SetFontSize 37
+  PlayAlertSound 6 300
+
+Show # A-Tier Augment (currency)
+  Class == "Augment"
+  BaseType == "Greater Rune of Leadership" "Greater Rune of Tithing"
+  PlayEffect Red
+  MinimapIcon 1 Red Circle
+  SetTextColor 153 0 0 255
+  SetBackgroundColor 237 233 222 230
+  SetBorderColor 153 0 0 255
+  SetFontSize 37
+  PlayAlertSound 6 300
+
+Show # B-Tier Augment (currency)
+  Class == "Augment"
+  BaseType == "Greater Rune of Nobility"
+  PlayEffect Orange
+  MinimapIcon 2 Orange Circle
+  SetTextColor 123 67 11 255
+  SetBackgroundColor 237 233 222 230
+  SetBorderColor 123 67 11 255
+  SetFontSize 37
+  PlayAlertSound 2 200
+
+#######################################################
+### Meta-Crafting Runes
+#######################################################
+
+Show # S-Tier Augment (currency)
+  Class == "Augment"
+  BaseType == "Masterwork Rune" "Aldur's Legacy" "Passion of Aldur" "Breath of Aldur" "Ire of Aldur" "Betrayal of Aldur" "Serle's Triumph" "Cadigan's Epiphany" "Astrid's Creativity" "Uhtred's Sidereus" "Kolr's Hunt" "Vorana's Carnage" "Thrud's Might" "Medved's Tending" "Katla's Gloom"
+  PlayEffect Purple
+  MinimapIcon 1 Purple Circle
+  SetTextColor 79 0 122 255
+  SetBackgroundColor 237 233 222 230
+  SetBorderColor 79 0 122 255
+  SetFontSize 37
+  PlayAlertSound 6 300
+
+#######################################################
+### Mythical Runes
+#######################################################
+
+Show # S-Tier Augment (currency)
+  Class == "Augment"
+  BaseType == "Rune of Vitality" "Rune of the Hunt" "Rune of Acrobatics" "Rune of Culmination" "Rune of Renown" "Rune of Accumulation" "Rune of Foundations" "Rune of the Prism" "Rune of the Blossom" "Rune of Consistency" "Rune of Reach" "Rune of Vital Flame" "Rune of Confrontation"
+  PlayEffect Purple
+  MinimapIcon 1 Purple Circle
+  SetTextColor 79 0 122 255
+  SetBackgroundColor 237 233 222 230
+  SetBorderColor 79 0 122 255
+  SetFontSize 37
+  PlayAlertSound 6 300
+
+#######################################################
+### Omens
+#######################################################
+
+Show # S-Tier Omen (currency)
+  Class == "Omen"
+  BaseType == "Omen of Amelioration" "Omen of Whittling" "Omen of Sinistral Erasure" "Omen of Dextral Erasure" "Omen of Corruption" "Omen of Sinistral Annulment" "Omen of Dextral Annulment" "Omen of the Blessed" "Omen of Chaotic Rarity" "Omen of Chance" "Omen of Sanctification" "Omen of Dextral Crystallisation" "Omen of Sinistral Crystallisation" "Omen of Abyssal Echoes" "Omen of Light"
+  PlayEffect Purple
+  MinimapIcon 1 Purple Circle
+  SetTextColor 79 0 122 255
+  SetBackgroundColor 237 233 222 230
+  SetBorderColor 79 0 122 255
+  SetFontSize 37
+  PlayAlertSound 6 300
+
+Show # A-Tier Omen (currency)
+  Class == "Omen"
+  BaseType == "Omen of Greater Exaltation" "Omen of Sinistral Exaltation" "Omen of Dextral Exaltation" "Omen of Answered Prayers" "Omen of Secret Compartments" "Omen of the Hunt" "Omen of Reinforcements" "Omen of Bartering" "Omen of Chaotic Quantity" "Omen of Chaotic Monsters" "Omen of the Ancients" "Omen of Catalysing Exaltation" "Omen of Sinistral Necromancy" "Aldur's Saga" "Medved's Saga" "Vorana's Saga" "Uhtred's Saga" "Olroth's Saga" "Omen of Chaotic Effectiveness"
+  PlayEffect Red
+  MinimapIcon 1 Red Circle
+  SetTextColor 153 0 0 255
+  SetBackgroundColor 237 233 222 230
+  SetBorderColor 153 0 0 255
+  SetFontSize 37
+  PlayAlertSound 6 300
+
+Show # B-Tier Omen (currency)
+  Class == "Omen"
+  BaseType == "Omen of Refreshment" "Omen of Resurgence" "Omen of the Sovereign" "Omen of the Blackblooded" "Omen of Putrefaction" "Omen of Dextral Necromancy"
+  PlayEffect Orange
+  MinimapIcon 2 Orange Circle
+  SetTextColor 123 67 11 255
+  SetBackgroundColor 237 233 222 230
+  SetBorderColor 123 67 11 255
+  SetFontSize 37
+  PlayAlertSound 2 200
+
+Show # C-Tier Omen (currency)
+  Class == "Omen"
+  BaseType == "Omen of Gambling" "Omen of the Liege"
+  PlayEffect Yellow
+  MinimapIcon 2 Yellow Circle
+  PlayAlertSound 2 200
+
+#######################################################
+### Ores
+#######################################################
+
+Show # A-Tier Ores (currency)
+  Class == "Stackable Currency"
+  BaseType == "Venerable Starlit Ore" "Revered Starlit Ore" "Veridical Starlit Ore" "Warding Starlit Ore" "Starlit Ore"
+  PlayEffect Red
+  MinimapIcon 1 Red Circle
+  SetTextColor 153 0 0 255
+  SetBackgroundColor 237 233 222 230
+  SetBorderColor 153 0 0 255
+  SetFontSize 37
+  PlayAlertSound 6 300
+
+#######################################################
+### Perfect Runes
+#######################################################
+
+Show # S-Tier Augment (currency)
+  Class == "Augment"
+  BaseType == "Perfect Desert Rune" "Perfect Glacial Rune" "Perfect Storm Rune" "Perfect Iron Rune" "Perfect Body Rune" "Perfect Mind Rune" "Perfect Rebirth Rune" "Perfect Inspiration Rune" "Perfect Stone Rune" "Perfect Vision Rune" "Perfect Robust Rune" "Perfect Adept Rune" "Perfect Resolve Rune" "Perfect Ward Rune" "Perfect Charging Rune"
+  PlayEffect Purple
+  MinimapIcon 1 Purple Circle
+  SetTextColor 79 0 122 255
+  SetBackgroundColor 237 233 222 230
+  SetBorderColor 79 0 122 255
+  SetFontSize 37
+  PlayAlertSound 6 300
+
+#######################################################
+### Regular Runes
+#######################################################
+
+Show # B-Tier Augment (currency)
+  Class == "Augment"
+  BaseType == "Iron Rune" "Greater Desert Rune" "Greater Glacial Rune" "Greater Storm Rune" "Greater Iron Rune" "Greater Body Rune" "Greater Mind Rune" "Greater Rebirth Rune" "Greater Inspiration Rune" "Greater Stone Rune" "Greater Vision Rune" "Greater Robust Rune" "Greater Adept Rune" "Greater Resolve Rune" "Lesser Ward Rune" "Ward Rune" "Greater Ward Rune" "Lesser Charging Rune" "Charging Rune" "Greater Charging Rune"
+  PlayEffect Orange
+  MinimapIcon 2 Orange Circle
+  SetTextColor 123 67 11 255
+  SetBackgroundColor 237 233 222 230
+  SetBorderColor 123 67 11 255
+  SetFontSize 37
+  PlayAlertSound 2 200
+
+Show # C-Tier Augment (currency)
+  Class == "Augment"
+  BaseType == "Desert Rune" "Glacial Rune" "Storm Rune" "Body Rune" "Mind Rune" "Rebirth Rune" "Inspiration Rune" "Stone Rune" "Vision Rune" "Robust Rune" "Adept Rune" "Resolve Rune" "Lesser Desert Rune" "Lesser Glacial Rune" "Lesser Storm Rune" "Lesser Iron Rune" "Lesser Body Rune" "Lesser Mind Rune" "Lesser Rebirth Rune" "Lesser Inspiration Rune" "Lesser Stone Rune" "Lesser Vision Rune" "Lesser Robust Rune" "Lesser Adept Rune" "Lesser Resolve Rune"
+  PlayEffect Yellow
+  MinimapIcon 2 Yellow Circle
+  PlayAlertSound 2 200
+
+#######################################################
+### Soul Cores
+#######################################################
+
+Show # S-Tier Augment (currency)
+  Class == "Augment"
+  BaseType == "Quipolatl's Soul Core of Flow" "Tzamoto's Soul Core of Ferocity" "Xopec's Soul Core of Power" "Soul Core of Tacati" "Soul Core of Jiquani" "Soul Core of Zalatl" "Soul Core of Azcapa" "Soul Core of Quipolatl" "Soul Core of Ticaba"
+  PlayEffect Purple
+  MinimapIcon 1 Purple Circle
+  SetTextColor 79 0 122 255
+  SetBackgroundColor 237 233 222 230
+  SetBorderColor 79 0 122 255
+  SetFontSize 37
+  PlayAlertSound 6 300
+
+Show # A-Tier Augment (currency)
+  Class == "Augment"
+  BaseType == "Hayoxi's Soul Core of Heatproofing" "Zalatl's Soul Core of Insulation" "Topotante's Soul Core of Dampening" "Atmohua's Soul Core of Retreat" "Uromoti's Soul Core of Attenuation" "Opiloti's Soul Core of Assault" "Guatelitzi's Soul Core of Endurance" "Estazunti's Soul Core of Convalescence" "Tacati's Soul Core of Affliction" "Cholotl's Soul Core of War" "Citaqualotl's Soul Core of Foulness" "Xipocado's Soul Core of Dominion" "Soul Core of Opiloti" "Soul Core of Citaqualotl" "Soul Core of Puhuarte" "Soul Core of Tzamoto" "Soul Core of Xopec" "Soul Core of Topotante" "Soul Core of Atmohua" "Soul Core of Cholotl" "Soul Core of Zantipi"
+  PlayEffect Red
+  MinimapIcon 1 Red Circle
+  SetTextColor 153 0 0 255
+  SetBackgroundColor 237 233 222 230
+  SetBorderColor 153 0 0 255
+  SetFontSize 37
+  PlayAlertSound 6 300
+
+#######################################################
+### Tablets
+#######################################################
+
+Show # S-Tier Tablet (currency)
+  Class == "Tablet"
+  BaseType == "Ritual Tablet"
+  PlayEffect Purple
+  MinimapIcon 1 Purple Circle
+  SetTextColor 79 0 122 255
+  SetBackgroundColor 237 233 222 230
+  SetBorderColor 79 0 122 255
+  SetFontSize 37
+  PlayAlertSound 6 300
+
+Show # A-Tier Tablet (currency)
+  Class == "Tablet"
+  BaseType == "Breach Tablet" "Delirium Tablet" "Abyss Tablet" "Temple Tablet"
+  PlayEffect Red
+  MinimapIcon 1 Red Circle
+  SetTextColor 153 0 0 255
+  SetBackgroundColor 237 233 222 230
+  SetBorderColor 153 0 0 255
+  SetFontSize 37
+  PlayAlertSound 6 300
+
+Show # B-Tier Tablet (currency)
+  Class == "Tablet"
+  BaseType == "Irradiated Tablet" "Overseer Tablet"
+  PlayEffect Orange
+  MinimapIcon 2 Orange Circle
+  SetTextColor 123 67 11 255
+  SetBackgroundColor 237 233 222 230
+  SetBorderColor 123 67 11 255
+  SetFontSize 37
+  PlayAlertSound 2 200
+
+#######################################################
+### Uncut Gems
+#######################################################
+
+Show # S-Tier Uncut Skill Gems (currency)
+  Class == "Uncut Skill Gems"
+  BaseType == "Uncut Skill Gem (Level 20)"
+  PlayEffect Purple
+  MinimapIcon 1 Purple Circle
+  SetTextColor 79 0 122 255
+  SetBackgroundColor 237 233 222 230
+  SetBorderColor 79 0 122 255
+  SetFontSize 37
+  PlayAlertSound 6 300
+
+Show # S-Tier Uncut Spirit Gems (currency)
+  Class == "Uncut Spirit Gems"
+  BaseType == "Uncut Spirit Gem (Level 19)" "Uncut Spirit Gem (Level 20)"
+  PlayEffect Purple
+  MinimapIcon 1 Purple Circle
+  SetTextColor 79 0 122 255
+  SetBackgroundColor 237 233 222 230
+  SetBorderColor 79 0 122 255
+  SetFontSize 37
+  PlayAlertSound 6 300
+
+Show # A-Tier Uncut Skill Gems (currency)
+  Class == "Uncut Skill Gems"
+  BaseType == "Uncut Skill Gem (Level 19)"
+  PlayEffect Red
+  MinimapIcon 1 Red Circle
+  SetTextColor 153 0 0 255
+  SetBackgroundColor 237 233 222 230
+  SetBorderColor 153 0 0 255
+  SetFontSize 37
+  PlayAlertSound 6 300
+
+Show # A-Tier Uncut Spirit Gems (currency)
+  Class == "Uncut Spirit Gems"
+  BaseType == "Uncut Spirit Gem (Level 4)" "Uncut Spirit Gem (Level 5)" "Uncut Spirit Gem (Level 6)" "Uncut Spirit Gem (Level 7)" "Uncut Spirit Gem (Level 8)" "Uncut Spirit Gem (Level 9)" "Uncut Spirit Gem (Level 10)" "Uncut Spirit Gem (Level 11)" "Uncut Spirit Gem (Level 12)" "Uncut Spirit Gem (Level 13)" "Uncut Spirit Gem (Level 14)" "Uncut Spirit Gem (Level 15)" "Uncut Spirit Gem (Level 16)" "Uncut Spirit Gem (Level 17)" "Uncut Spirit Gem (Level 18)"
+  PlayEffect Red
+  MinimapIcon 1 Red Circle
+  SetTextColor 153 0 0 255
+  SetBackgroundColor 237 233 222 230
+  SetBorderColor 153 0 0 255
+  SetFontSize 37
+  PlayAlertSound 6 300
+
+Show # B-Tier Uncut Skill Gems (currency)
+  Class == "Uncut Skill Gems"
+  BaseType == "Uncut Skill Gem (Level 1)" "Uncut Skill Gem (Level 2)" "Uncut Skill Gem (Level 3)" "Uncut Skill Gem (Level 4)" "Uncut Skill Gem (Level 5)" "Uncut Skill Gem (Level 6)" "Uncut Skill Gem (Level 7)" "Uncut Skill Gem (Level 8)" "Uncut Skill Gem (Level 9)" "Uncut Skill Gem (Level 10)" "Uncut Skill Gem (Level 11)" "Uncut Skill Gem (Level 12)" "Uncut Skill Gem (Level 13)" "Uncut Skill Gem (Level 14)" "Uncut Skill Gem (Level 15)" "Uncut Skill Gem (Level 16)" "Uncut Skill Gem (Level 17)" "Uncut Skill Gem (Level 18)"
+  PlayEffect Orange
+  MinimapIcon 2 Orange Circle
+  SetTextColor 123 67 11 255
+  SetBackgroundColor 237 233 222 230
+  SetBorderColor 123 67 11 255
+  SetFontSize 37
+  PlayAlertSound 2 200
+
+Show # B-Tier Uncut Support Gems (currency)
+  Class == "Uncut Support Gems"
+  BaseType == "Uncut Support Gem (Level 1)" "Uncut Support Gem (Level 2)" "Uncut Support Gem (Level 3)" "Uncut Support Gem (Level 4)" "Uncut Support Gem (Level 5)"
+  PlayEffect Orange
+  MinimapIcon 2 Orange Circle
+  SetTextColor 123 67 11 255
+  SetBackgroundColor 237 233 222 230
+  SetBorderColor 123 67 11 255
+  SetFontSize 37
+  PlayAlertSound 2 200
+
+#######################################################
+### Vaal Theses
+#######################################################
+
+Show # S-Tier Augment (currency)
+  Class == "Augment"
+  BaseType == "Guatelitzi's Thesis" "Citaqualotl's Thesis" "Jiquani's Thesis" "Quipolatl's Thesis"
+  PlayEffect Purple
+  MinimapIcon 1 Purple Circle
+  SetTextColor 79 0 122 255
+  SetBackgroundColor 237 233 222 230
+  SetBorderColor 79 0 122 255
+  SetFontSize 37
+  PlayAlertSound 6 300
+
+#######################################################
+### Vault Keys
+#######################################################
+
+Show # S-Tier Vault Keys (currency)
+  Class == "Vault Keys"
+  BaseType == "Twilight Reliquary Key" "Xesht's Reliquary Key" "The Trialmaster's Reliquary Key" "Ritualistic Reliquary Key" "Tangmazu's Reliquary Key" "Olroth's Reliquary Key" "The Arbiter's Reliquary Key" "Zarokh's Reliquary Key: Against the Darkness" "Zarokh's Reliquary Key: Sandstorm Visage" "Zarokh's Reliquary Key: Blessed Bonds" "Zarokh's Reliquary Key: Sekhema's Resolve" "Zarokh's Reliquary Key: Temporalis" "Azmeri Reliquary Key"
+  PlayEffect Purple
+  MinimapIcon 1 Purple Circle
+  SetTextColor 79 0 122 255
+  SetBackgroundColor 237 233 222 230
+  SetBorderColor 79 0 122 255
+  SetFontSize 37
+  PlayAlertSound 6 300
+
+#######################################################
+### Warding Runes
+#######################################################
+
+Show # A-Tier Augment (currency)
+  Class == "Augment"
+  BaseType == "Warding Rune of Reinforcement" "Warding Rune of Protection" "Warding Rune of Disintegration" "Warding Rune of Desperation" "Warding Rune of Symbiosis" "Warding Rune of Courage" "Warding Rune of Stability" "Warding Rune of Glancing" "Warding Rune of Heart" "Warding Rune of Nourishment" "Warding Rune of Annihilation" "Warding Rune of Armature" "Warding Rune of Obsession" "Warding Rune of Equinox" "Warding Rune of Salvaging" "Warding Rune of Bodyguards" "Warding Rune of Hollowing"
+  PlayEffect Red
+  MinimapIcon 1 Red Circle
+  SetTextColor 153 0 0 255
+  SetBackgroundColor 237 233 222 230
+  SetBorderColor 153 0 0 255
+  SetFontSize 37
+  PlayAlertSound 6 300
+
+#######################################################
+### Wombgifts
+#######################################################
+
+Show # A-Tier Wombgifts (currency)
+  Class == "Wombgifts"
+  BaseType == "Ornate Wombgift" "Lavish Wombgift" "Revelatory Wombgift" "Banded Wombgift" "Signet Wombgift"
+  PlayEffect Red
+  MinimapIcon 1 Red Circle
+  SetTextColor 153 0 0 255
+  SetBackgroundColor 237 233 222 230
+  SetBorderColor 153 0 0 255
+  SetFontSize 37
+  PlayAlertSound 6 300
+
+#######################################################
+### Bottom Free-text Rules
+#######################################################
+
+
+
+#######################################################
+### Filter Configuration
+#######################################################
+# Game: PoE2
+# Version: 1.1.161.164
+# Export date: 2026-05-30T03:25:33.752Z
+#######################################################
+# [[Config Start]]
+# {
+#   "showLevelingGear": true,
+#   "showLevelingGearMinAreaLevel": null,
+#   "showLevelingGearExcellentSocketed": true,
+#   "showLevelingGearExcellentSocketGroup": null,
+#   "showLevelingGearExcellentSocketedDifference": null,
+#   "showLevelingGearOtherSocketed": true,
+#   "showLevelingGearOtherSocketGroup": null,
+#   "showLevelingGearOtherSocketedLevelDifference": 10,
+#   "showLevelingGearNormal": true,
+#   "showLevelingGearNormalLevelDifference": 5,
+#   "showLevelingGearMagic": true,
+#   "showLevelingGearMagicLevelDifference": 10,
+#   "showLevelingGearRare": true,
+#   "showLevelingGearRareLevelDifference": 20,
+#   "showLevelingGearIgnoreLevelDifferenceForSpecialWeaponTypes": true,
+#   "showLevelingGearWeapons": true,
+#   "showLevelingGearWeaponClasses": [
+#     "One Hand Maces",
+#     "Two Hand Maces"
+#   ],
+#   "showLevelingGearArmour": true,
+#   "showLevelingGearArmourDefenceTypes": [
+#     "Arm"
+#   ],
+#   "showLevelingFlasks": true,
+#   "showLevelingFlasksAlwaysHideHybrid": true,
+#   "showLevelingGold": true,
+#   "showVendoringRares": true,
+#   "showVendoringRaresSize": "All",
+#   "showVendoringRaresUntilAreaLevel": 40,
+#   "showVendoringMagics": true,
+#   "showVendoringMagicsSize": "TwoByTwoOnly",
+#   "showVendoringMagicsUntilAreaLevel": 20,
+#   "showVendoringRaresType": "ShowStyled",
+#   "showChaosRecipe": false,
+#   "showChaosRecipeTarget": [
+#     "All"
+#   ],
+#   "showExaltRecipe": false,
+#   "showExaltRecipeTarget": [
+#     "All"
+#   ],
+#   "showExaltRecipeInfluence": [
+#     "All"
+#   ],
+#   "showJewellersRecipe": true,
+#   "showChromaticRecipe": true,
+#   "showChromaticRecipeType": "TwoByTwoOnly",
+#   "showQualityWeapons": true,
+#   "showQualityWeaponsMinQuality": 1,
+#   "showQualityWeaponsSize": "All",
+#   "showSocketedGear": true,
+#   "showSocketedGearType": "All",
+#   "showQualityMartialWeapons": true,
+#   "showQualityMartialWeaponsMinQuality": 1,
+#   "showQualityMartialWeaponsSize": "All",
+#   "showQualityCasterWeapons": true,
+#   "showQualityCasterWeaponsMinQuality": 1,
+#   "showQualityCasterWeaponsSize": "All",
+#   "showQualityArmour": true,
+#   "showQualityArmourMinQuality": 1,
+#   "showQualityArmourSize": "All",
+#   "flaskFilters": [],
+#   "showQualityFlasks": true,
+#   "showQualityFlasksMinQuality": 1,
+#   "showQualityCharms": true,
+#   "showQualityCharmsMinQuality": 1,
+#   "showHighILevelCharms": true,
+#   "showHighILevelCharmsMinILevel": 82,
+#   "showHighILevelCharmTypes": [
+#     "Thawing Charm",
+#     "Silver Charm",
+#     "Golden Charm",
+#     "Staunching Charm",
+#     "Stone Charm"
+#   ],
+#   "showHighILevelFlasks": false,
+#   "showHighILevelFlasksMinILevel": 84,
+#   "showHighILevelFlaskTypes": [
+#     "All"
+#   ],
+#   "hideLifeFlasks": false,
+#   "hideManaFlasks": false,
+#   "hideHybridFlasks": false,
+#   "hideUtilityFlasks": false,
+#   "hideTinctures": false,
+#   "hideCharms": false,
+#   "hideScrolls": false,
+#   "hideScrollsLowerThan": null,
+#   "hidePortalScrolls": false,
+#   "hidePortalScrollsLowerThan": null,
+#   "hideGold": false,
+#   "hideGoldLowerThan": 5,
+#   "showLargeGoldStacks": true,
+#   "showLargeGoldStacksMinStackSize": 100,
+#   "showHugeGoldStacks": true,
+#   "showHugeGoldStacksMinStackSize": 200,
+#   "hideRegularRunes": false,
+#   "hideRegularRunesExceptions": [
+#     "None"
+#   ],
+#   "hideCurrency": false,
+#   "hideCurrencyTypes": [
+#     "Transmutation Shard",
+#     "Artificer's Shard"
+#   ],
+#   "hideUncutGems": false,
+#   "hideUncutSkillGemsBelowLevel": null,
+#   "hideUncutSpiritGemsBelowLevel": null,
+#   "hideUncutSupportGemsBelowLevel": null,
+#   "showTopTierAwakenedGems": true,
+#   "showTopTierSpecialSupportGems": true,
+#   "showLvl21Gems": true,
+#   "showLevelGems": true,
+#   "showLevelGemsMinLevel": 18,
+#   "showOtherLevelGems": true,
+#   "showQuality23Gems": true,
+#   "showQualityGems": true,
+#   "showQualityGemsMinQuality": 10,
+#   "showOtherQualityGems": true,
+#   "showSearchedGems": true,
+#   "showSearchedGemTypes": [
+#     "None"
+#   ],
+#   "hideOtherGems": false,
+#   "hideOtherGemsExceptVaalGems": false,
+#   "showTrialItems": true,
+#   "showRareWaystones": true,
+#   "showOtherWaystones": true,
+#   "showHeistBlueprints": true,
+#   "showHeistContracts": true,
+#   "showHeistLocations": [
+#     "All"
+#   ],
+#   "showRoguesMarkers": true,
+#   "show6LinkedGear": true,
+#   "dynamicWaystones": false,
+#   "waystoneFilterType": "StaticDefault",
+#   "dynamicWaystonesLevel": null,
+#   "mapTypesLowTierMemoryInfluenced": true,
+#   "mapTypesLowTierBlighted": false,
+#   "mapTypesLowTierDelirium": false,
+#   "mapTypesLowTierMinTier": 14,
+#   "mapTypesT16Normal": true,
+#   "mapTypesT16EightMod": true,
+#   "mapTypesT16Blighted": true,
+#   "mapTypesT16Influenced": true,
+#   "mapTypesT16MemoryInfluenced": true,
+#   "mapTypesT16MemoryInfluencedCorrupted": true,
+#   "mapTypesT16Delirium": true,
+#   "mapTypesT17": true,
+#   "mapTypesT17Corrupted": true,
+#   "mapTypesBlightRavaged": true,
+#   "mapTypesBlightRavagedCorrupted": true,
+#   "weaponFilters": [
+#     {
+#       "equipmentType": "gear",
+#       "fromClassPreset": true,
+#       "show": false,
+#       "weaponType": [
+#         "One Hand Maces",
+#         "Two Hand Maces"
+#       ],
+#       "baseTypeTier": "Basic",
+#       "rarity": "Normal",
+#       "baseTypeMode": "Tier",
+#       "specificBaseTypes": [
+#         "All"
+#       ],
+#       "highlightConfig": {
+#         "equipmentType": "gear",
+#         "regularNormal": true,
+#         "regularMagic": true,
+#         "regularRare": true,
+#         "rare": true,
+#         "rareMinTier": 2,
+#         "magic": true,
+#         "magicMinTier": 3,
+#         "lowTierRare": false,
+#         "lowTierRareMinTier": 4,
+#         "lowTierMagic": false,
+#         "lowTierMagicMinTier": 4,
+#         "excellentILevel": true,
+#         "excellentILevelMin": 82,
+#         "goodILevel": true,
+#         "goodILevelMin": 81,
+#         "excellentExceptional": true,
+#         "excellentExceptionalMinQuality": 28,
+#         "goodExceptional": true,
+#         "goodExceptionalMinQuality": 24,
+#         "excellentCraftingBase": true,
+#         "excellentCraftingBaseMinQuality": 28,
+#         "excellentCraftingBaseMinItemLevel": 83,
+#         "goodCraftingBase": true,
+#         "goodCraftingBaseMinQuality": 24,
+#         "goodCraftingBaseMinItemLevel": 83,
+#         "excellentMemoryStrands": true,
+#         "excellentMemoryStrandsMinStrands": 60,
+#         "goodMemoryStrands": true,
+#         "goodMemoryStrandsMinStrands": 20,
+#         "sixLink": true,
+#         "fiveLink": false
+#       }
+#     }
+#   ],
+#   "armourFilters": [
+#     {
+#       "equipmentType": "gear",
+#       "fromClassPreset": true,
+#       "show": false,
+#       "armourType": [
+#         "Body Armours",
+#         "Helmets",
+#         "Gloves",
+#         "Boots",
+#         "Shields"
+#       ],
+#       "defenceType": [
+#         "Arm"
+#       ],
+#       "baseTypeTier": "Basic",
+#       "rarity": "Normal",
+#       "baseTypeMode": "Tier",
+#       "specificBaseTypes": [
+#         "All"
+#       ],
+#       "highlightConfig": {
+#         "equipmentType": "gear",
+#         "regularNormal": true,
+#         "regularMagic": true,
+#         "regularRare": true,
+#         "rare": true,
+#         "rareMinTier": 2,
+#         "magic": true,
+#         "magicMinTier": 3,
+#         "lowTierRare": false,
+#         "lowTierRareMinTier": 4,
+#         "lowTierMagic": false,
+#         "lowTierMagicMinTier": 4,
+#         "excellentILevel": true,
+#         "excellentILevelMin": 82,
+#         "goodILevel": true,
+#         "goodILevelMin": 81,
+#         "excellentExceptional": true,
+#         "excellentExceptionalMinQuality": 28,
+#         "goodExceptional": true,
+#         "goodExceptionalMinQuality": 24,
+#         "excellentCraftingBase": true,
+#         "excellentCraftingBaseMinQuality": 28,
+#         "excellentCraftingBaseMinItemLevel": 83,
+#         "goodCraftingBase": true,
+#         "goodCraftingBaseMinQuality": 24,
+#         "goodCraftingBaseMinItemLevel": 83,
+#         "excellentMemoryStrands": true,
+#         "excellentMemoryStrandsMinStrands": 60,
+#         "goodMemoryStrands": true,
+#         "goodMemoryStrandsMinStrands": 20,
+#         "sixLink": true,
+#         "fiveLink": false
+#       }
+#     }
+#   ],
+#   "jewelleryFilters": [
+#     {
+#       "equipmentType": "jewellery",
+#       "fromProgressPreset": true,
+#       "jewelleryType": "Rings",
+#       "jewelleryBaseTypes": [
+#         "Gold Ring",
+#         "Prismatic Ring",
+#         "Amethyst Ring",
+#         "Dusk Ring",
+#         "Gloam Ring",
+#         "Penumbra Ring",
+#         "Tenebrous Ring",
+#         "Abyssal Signet",
+#         "Biostatic Ring",
+#         "Vitalic Ring",
+#         "Mnemonic Ring",
+#         "Kinetic Ring",
+#         "Oneiric Ring",
+#         "Grasping Ring"
+#       ],
+#       "show": true,
+#       "rarity": "Normal",
+#       "highlightConfig": {
+#         "equipmentType": "jewellery",
+#         "regularNormal": true,
+#         "regularMagic": true,
+#         "regularRare": true,
+#         "excellentILevel": true,
+#         "excellentILevelMin": 82,
+#         "goodILevel": true,
+#         "goodILevelMin": 81,
+#         "rare": true,
+#         "rareMinTier": 2,
+#         "magic": true,
+#         "magicMinTier": 3,
+#         "excellentMemoryStrands": true,
+#         "excellentMemoryStrandsMinStrands": 60,
+#         "goodMemoryStrands": true,
+#         "goodMemoryStrandsMinStrands": 20
+#       }
+#     },
+#     {
+#       "equipmentType": "jewellery",
+#       "fromProgressPreset": true,
+#       "jewelleryType": "Amulets",
+#       "jewelleryBaseTypes": [
+#         "Gold Amulet",
+#         "Solar Amulet",
+#         "Dusk Amulet",
+#         "Gloam Amulet",
+#         "Penumbra Amulet",
+#         "Tenebrous Amulet",
+#         "Pearlescent Amulet",
+#         "Veridical Chain",
+#         "Lament Amulet",
+#         "Portent Amulet",
+#         "Absent Amulet",
+#         "Corona Amulet",
+#         "Distorted Amulet",
+#         "Twisted Amulet"
+#       ],
+#       "show": true,
+#       "rarity": "Normal",
+#       "highlightConfig": {
+#         "equipmentType": "jewellery",
+#         "regularNormal": true,
+#         "regularMagic": true,
+#         "regularRare": true,
+#         "excellentILevel": true,
+#         "excellentILevelMin": 82,
+#         "goodILevel": true,
+#         "goodILevelMin": 81,
+#         "rare": true,
+#         "rareMinTier": 2,
+#         "magic": true,
+#         "magicMinTier": 3,
+#         "excellentMemoryStrands": true,
+#         "excellentMemoryStrandsMinStrands": 60,
+#         "goodMemoryStrands": true,
+#         "goodMemoryStrandsMinStrands": 20
+#       }
+#     },
+#     {
+#       "equipmentType": "jewellery",
+#       "fromProgressPreset": true,
+#       "jewelleryType": "Belts",
+#       "jewelleryBaseTypes": [
+#         "Golden Obi",
+#         "Utility Belt",
+#         "Stalking Belt",
+#         "Invoking Belt",
+#         "Sinew Belt",
+#         "Forking Belt"
+#       ],
+#       "show": true,
+#       "rarity": "Normal",
+#       "highlightConfig": {
+#         "equipmentType": "jewellery",
+#         "regularNormal": true,
+#         "regularMagic": true,
+#         "regularRare": true,
+#         "excellentILevel": true,
+#         "excellentILevelMin": 82,
+#         "goodILevel": true,
+#         "goodILevelMin": 81,
+#         "rare": true,
+#         "rareMinTier": 2,
+#         "magic": true,
+#         "magicMinTier": 3,
+#         "excellentMemoryStrands": true,
+#         "excellentMemoryStrandsMinStrands": 60,
+#         "goodMemoryStrands": true,
+#         "goodMemoryStrandsMinStrands": 20
+#       }
+#     }
+#   ],
+#   "jewelFilters": [
+#     {
+#       "equipmentType": "jewel",
+#       "fromClassPreset": true,
+#       "show": true,
+#       "jewelType": [
+#         "Ruby"
+#       ],
+#       "rarity": "Magic",
+#       "highlightConfig": {
+#         "equipmentType": "jewel",
+#         "regularMagic": true,
+#         "regularRare": true,
+#         "excellentILevel": false,
+#         "excellentILevelMin": 85,
+#         "goodILevel": false,
+#         "goodILevelMin": 84
+#       }
+#     }
+#   ],
+#   "showTieredRareGear": true,
+#   "showTieredRareGearMinBaseTypeTier": "Basic",
+#   "showTieredRareGearMinTier": 2,
+#   "showTieredMagicGear": true,
+#   "showTieredMagicGearMinBaseTypeTier": "Basic",
+#   "showTieredMagicGearMinTier": 2,
+#   "showLowTierTieredRareGear": false,
+#   "showLowTierTieredRareGearMinTier": 3,
+#   "showLowTierTieredMagicGear": false,
+#   "showLowTierTieredMagicGearMinTier": 3,
+#   "showTieredRareJewellery": true,
+#   "showTieredRareJewelleryTypes": [
+#     "All"
+#   ],
+#   "showTieredRareJewelleryMinIlevel": null,
+#   "showTieredRareJewelleryMinTier": 3,
+#   "showTieredMagicJewellery": true,
+#   "showTieredMagicJewelleryTypes": [
+#     "All"
+#   ],
+#   "showTieredMagicJewelleryMinIlevel": null,
+#   "showTieredMagicJewelleryMinTier": 4,
+#   "showInfluencedGear": true,
+#   "showInfluencedGearMinBaseTypeTier": "Elite",
+#   "showInfluencedGearMinItemLevel": null,
+#   "showFracturedGear": true,
+#   "showFracturedGearMinBaseTypeTier": "Elite",
+#   "showFracturedGearMinItemLevel": null,
+#   "showSynthesisedGear": true,
+#   "showSynthesisedGearMinBaseTypeTier": "Elite",
+#   "showSynthesisedGearMinItemLevel": null,
+#   "showVeiledGear": true,
+#   "showVeiledGearMinBaseTypeTier": "Elite",
+#   "showVeiledGearMinItemLevel": null,
+#   "showVeiledGearOfSyndicateMembers": [
+#     "All Members"
+#   ],
+#   "showMemoryStrandGear": true,
+#   "showMemoryStrandGearMinBaseTypeTier": "Elite",
+#   "showMemoryStrandGearMinItemLevel": null,
+#   "showMemoryStrandGearMinStrands": 60,
+#   "showInfluencedJewellery": true,
+#   "showFracturedJewellery": true,
+#   "showSynthesisedJewellery": true,
+#   "showVeiledJewellery": true,
+#   "showVeiledJewelleryOfSyndicateMembers": [
+#     "All Members"
+#   ],
+#   "showMemoryStrandJewellery": true,
+#   "showMemoryStrandJewelleryMinStrands": 60,
+#   "showCorruptedImplicitJewels": true,
+#   "showCorruptedImplicitJewelsTypes": [
+#     "All"
+#   ],
+#   "showCorruptedImplicitJewelsMinImplicits": 1,
+#   "showCorruptedImplicitJewelsMinExplicits": 3,
+#   "showExcellentClusterJewelBases": true,
+#   "showGoodClusterJewelBases": true,
+#   "identifiedItemConfigs": [
+#     {
+#       "enabled": true,
+#       "default": true,
+#       "name": "Excellent Rare Equipment",
+#       "type": "Equipment",
+#       "itemTier": "Excellent",
+#       "rarityComparator": "==",
+#       "rarity": "Rare",
+#       "minGearTier": "Expert",
+#       "minGreatPrefixes": 1,
+#       "minGreatSuffixes": 1,
+#       "minGoodMods": 4,
+#       "maxBadMods": 0
+#     },
+#     {
+#       "enabled": true,
+#       "default": true,
+#       "name": "Good Rare Equipment",
+#       "type": "Equipment",
+#       "itemTier": "Good",
+#       "rarityComparator": "==",
+#       "rarity": "Rare",
+#       "minGearTier": "Expert",
+#       "minGreatMods": 1,
+#       "minGoodMods": 3,
+#       "maxBadMods": 1
+#     },
+#     {
+#       "enabled": true,
+#       "default": true,
+#       "name": "Excellent Magic Equipment",
+#       "type": "Equipment",
+#       "itemTier": "Excellent",
+#       "rarityComparator": "==",
+#       "rarity": "Magic",
+#       "minGearTier": "Expert",
+#       "minPerfectMods": 1
+#     },
+#     {
+#       "enabled": true,
+#       "default": true,
+#       "name": "Good Magic Equipment",
+#       "type": "Equipment",
+#       "itemTier": "Good",
+#       "rarityComparator": "==",
+#       "rarity": "Magic",
+#       "minGearTier": "Expert",
+#       "minGreatMods": 1
+#     },
+#     {
+#       "enabled": true,
+#       "default": true,
+#       "name": "Excellent Rare Jewels",
+#       "type": "Jewels",
+#       "itemTier": "Excellent",
+#       "rarityComparator": "==",
+#       "rarity": "Rare",
+#       "minGearTier": "Expert",
+#       "minGreatMods": 2,
+#       "minGoodMods": 3,
+#       "maxBadMods": 0
+#     },
+#     {
+#       "enabled": true,
+#       "default": true,
+#       "name": "Good Rare Jewels",
+#       "type": "Jewels",
+#       "itemTier": "Good",
+#       "rarityComparator": "==",
+#       "rarity": "Rare",
+#       "minGearTier": "Expert",
+#       "minGreatMods": 1,
+#       "minGoodMods": 2
+#     },
+#     {
+#       "enabled": true,
+#       "default": true,
+#       "name": "Excellent Magic Jewels",
+#       "type": "Jewels",
+#       "itemTier": "Excellent",
+#       "rarityComparator": "==",
+#       "rarity": "Magic",
+#       "minGearTier": "Expert",
+#       "minGreatMods": 1,
+#       "minGoodMods": 2
+#     },
+#     {
+#       "enabled": true,
+#       "default": true,
+#       "name": "Good Magic Jewels",
+#       "type": "Jewels",
+#       "itemTier": "Good",
+#       "rarityComparator": "==",
+#       "rarity": "Magic",
+#       "minGearTier": "Expert",
+#       "minGreatMods": 1
+#     }
+#   ],
+#   "showIdentifiedGear": false,
+#   "showIdentifiedJewellery": false,
+#   "showIdentifiedJewels": false,
+#   "showIdentifiedCustomItems": false,
+#   "showIdentifiedAttackWeaponCategories": [
+#     "All"
+#   ],
+#   "showIdentifiedAttackWeaponTypes": [
+#     "All"
+#   ],
+#   "showIdentifiedCasterWeaponCategories": [
+#     "All"
+#   ],
+#   "showIdentifiedGemWeaponCategories": [
+#     "All"
+#   ],
+#   "showIdentifiedQuiverCategories": [
+#     "All"
+#   ],
+#   "showIdentifiedLifeArmourCategories": [
+#     "All"
+#   ],
+#   "showIdentifiedLifeArmourTypesDefenceTypes": [
+#     "All"
+#   ],
+#   "showIdentifiedEnergyShieldArmourCategories": [
+#     "All"
+#   ],
+#   "showIdentifiedEnergyShieldArmourTypesDefenceTypes": [
+#     "Arm/ES",
+#     "ES",
+#     "Eva/ES"
+#   ],
+#   "showIdentifiedJewelleryCategories": [
+#     "All"
+#   ],
+#   "showIdentifiedJewelCategories": [
+#     "All"
+#   ],
+#   "showIdentifiedAbyssJewelCategories": [
+#     "All"
+#   ],
+#   "showIdentifiedTimeLostJewelCategories": [
+#     "All"
+#   ],
+#   "showRestrictedModIdentifiedItems": true,
+#   "showRestrictedModIdentifiedItemsGearTier": "Expert",
+#   "showRestrictedModIdentifiedItemsWeaponTypes": [
+#     "All"
+#   ],
+#   "showRestrictedModIdentifiedItemsDefenceTypes": [
+#     "All"
+#   ],
+#   "showRestrictedModIdentifiedItemsDelve": true,
+#   "showRestrictedModIdentifiedItemsIncursion": true,
+#   "showRestrictedModIdentifiedItemsBreach": true,
+#   "hideRemainingIdentifiedItems": false,
+#   "hideRemainingIdentifiedItemsIncludingCorrupted": false,
+#   "showExcellentExceptionalSocketedGear": false,
+#   "showGoodExceptionalSocketedGear": false,
+#   "showGoodExceptionalSocketedGearMinBaseTypeTier": "Advanced",
+#   "showExcellentExceptionalQualityGear": false,
+#   "showGoodExceptionalQualityGear": false,
+#   "showGoodExceptionalQualityGearMinQuality": 24,
+#   "showILevel82NormalGear": false,
+#   "showILevel82NormalGearMinBaseTypeTier": "Elite",
+#   "showILevel81NormalGear": false,
+#   "showILevel81NormalGearMinBaseTypeTier": "Elite",
+#   "showHighILevelJewellery": false,
+#   "showHighILevelJewelleryMinILevel": 82,
+#   "showWeaponCraftingBasesClasses": [
+#     "All"
+#   ],
+#   "showWeaponCraftingBasesMinItemLevel": 83,
+#   "showExcellentWeaponCraftingBases": true,
+#   "showGoodWeaponCraftingBases": true,
+#   "showArmourCraftingBasesTypes": [
+#     "All"
+#   ],
+#   "showArmourCraftingBasesMinItemLevel": 83,
+#   "showExcellentArmourCraftingBases": true,
+#   "showGoodArmourCraftingBases": true,
+#   "showExcellentGearBaseTypes": true,
+#   "showExcellentGearBaseTypesMinItemLevel": 83,
+#   "showGoodGearBaseTypes": true,
+#   "showGoodGearBaseTypesMinItemLevel": 83,
+#   "showExcellentJewelleryBaseTypes": true,
+#   "showExcellentJewelleryBaseTypesMinItemLevel": null,
+#   "showGoodJewelleryBaseTypes": true,
+#   "showGoodJewelleryBaseTypesMinItemLevel": null,
+#   "showOtherSpecialJewelleryBaseTypes": true,
+#   "showOtherSpecialJewelleryBaseTypesMinItemLevel": 85,
+#   "showOtherSpecialJewelleryBaseTypesTypes": [
+#     "All"
+#   ],
+#   "craftingBasesStyleOverride": {
+#     "name": "Crafting Bases",
+#     "displayOptions": {
+#       "active": false,
+#       "cosmeticOptions": {
+#         "minimapIconShape": "Kite"
+#       },
+#       "hidden": false,
+#       "displayType": "ItemTypeOverrides"
+#     }
+#   },
+#   "unidentifiedItemsStyleOverride": {
+#     "name": "Unidentified Equipment",
+#     "displayOptions": {
+#       "active": false,
+#       "cosmeticOptions": {
+#         "minimapIconShape": "Kite"
+#       },
+#       "hidden": false,
+#       "displayType": "ItemTypeOverrides"
+#     }
+#   },
+#   "identifiedItemsStyleOverride": {
+#     "name": "Identified Equipment",
+#     "displayOptions": {
+#       "active": false,
+#       "cosmeticOptions": {
+#         "minimapIconShape": "Kite"
+#       },
+#       "hidden": false,
+#       "displayType": "ItemTypeOverrides"
+#     }
+#   },
+#   "levelingItemsStyleOverride": {
+#     "name": "Leveling Gear",
+#     "displayOptions": {
+#       "active": false,
+#       "cosmeticOptions": {
+#         "minimapIconShape": "Kite",
+#         "fontSize": 41
+#       },
+#       "hidden": false,
+#       "displayType": "ItemTypeOverrides"
+#     }
+#   },
+#   "salvagingItemsStyleOverride": {
+#     "name": "Salvaging Gear",
+#     "displayOptions": {
+#       "active": false,
+#       "cosmeticOptions": {
+#         "minimapIconShape": "Kite"
+#       },
+#       "hidden": false,
+#       "displayType": "ItemTypeOverrides"
+#     }
+#   },
+#   "myItemsStyleOverride": {
+#     "name": "My Equipment",
+#     "displayOptions": {
+#       "active": false,
+#       "cosmeticOptions": {
+#         "minimapIconShape": "UpsideDownHouse"
+#       },
+#       "hidden": false,
+#       "displayType": "ItemTypeOverrides"
+#     }
+#   },
+#   "gemStyleOverride": {
+#     "name": "Gems",
+#     "displayOptions": {
+#       "active": true,
+#       "cosmeticOptions": {
+#         "minimapIconShape": "Circle"
+#       },
+#       "hidden": false,
+#       "displayType": "ItemTypeOverrides"
+#     }
+#   },
+#   "mapStyleOverride": {
+#     "name": "Waystones",
+#     "displayOptions": {
+#       "active": true,
+#       "cosmeticOptions": {
+#         "minimapIconShape": "Diamond"
+#       },
+#       "hidden": false,
+#       "displayType": "ItemTypeOverrides"
+#     }
+#   },
+#   "goldStyleOverride": {
+#     "name": "Gold",
+#     "displayOptions": {
+#       "active": true,
+#       "cosmeticOptions": {
+#         "minimapIconShape": "Star",
+#         "backgroundColor": "#000000aa"
+#       },
+#       "hidden": false,
+#       "displayType": "ItemTypeOverrides"
+#     }
+#   },
+#   "hideAllOtherGear": true,
+#   "hideRings": false,
+#   "hideRingsOfRarity": "Normal",
+#   "hideAmulets": false,
+#   "hideAmuletsOfRarity": "Normal",
+#   "hideTalismans": false,
+#   "hideBelts": false,
+#   "hideBeltsOfRarity": "Normal",
+#   "hideJewels": false,
+#   "hideJewelsOfRarity": "Magic",
+#   "tierCosmetics": [
+#     {
+#       "order": 0,
+#       "tier": "S",
+#       "name": "S-Tier",
+#       "hasChanges": false,
+#       "displayOptions": {
+#         "active": true,
+#         "hidden": false,
+#         "displayType": "Custom",
+#         "cosmeticOptions": {
+#           "highlight": true,
+#           "highlightColor": "Purple",
+#           "minimapIconSize": 0,
+#           "minimapIconShape": "Circle",
+#           "beam": true,
+#           "backgroundColor": "#ede9dee6",
+#           "borderColor": "#4f007aff",
+#           "textColor": "#4f007aff",
+#           "fontSize": 37,
+#           "alertSound": true,
+#           "alertSoundSound": "6",
+#           "alertSoundVolume": 300
+#         }
+#       }
+#     },
+#     {
+#       "order": 1,
+#       "tier": "A",
+#       "name": "A-Tier",
+#       "hasChanges": false,
+#       "displayOptions": {
+#         "active": true,
+#         "hidden": false,
+#         "displayType": "Custom",
+#         "cosmeticOptions": {
+#           "highlight": true,
+#           "highlightColor": "Red",
+#           "minimapIconSize": 1,
+#           "minimapIconShape": "Circle",
+#           "beam": true,
+#           "backgroundColor": "#ede9dee6",
+#           "borderColor": "#990000ff",
+#           "textColor": "#990000ff",
+#           "fontSize": 37,
+#           "alertSound": true,
+#           "alertSoundSound": "6",
+#           "alertSoundVolume": 300
+#         }
+#       }
+#     },
+#     {
+#       "order": 2,
+#       "tier": "B",
+#       "name": "B-Tier",
+#       "hasChanges": false,
+#       "displayOptions": {
+#         "active": true,
+#         "hidden": false,
+#         "displayType": "Custom",
+#         "cosmeticOptions": {
+#           "highlight": true,
+#           "highlightColor": "Orange",
+#           "minimapIconSize": 2,
+#           "minimapIconShape": "Circle",
+#           "beam": true,
+#           "backgroundColor": "#ede9dee6",
+#           "borderColor": "#7b430bff",
+#           "textColor": "#7b430bff",
+#           "fontSize": 37,
+#           "alertSound": true,
+#           "alertSoundSound": "2",
+#           "alertSoundVolume": 200
+#         }
+#       }
+#     },
+#     {
+#       "order": 3,
+#       "tier": "C",
+#       "name": "C-Tier",
+#       "hasChanges": false,
+#       "displayOptions": {
+#         "active": true,
+#         "hidden": false,
+#         "displayType": "Custom",
+#         "cosmeticOptions": {
+#           "highlight": true,
+#           "highlightColor": "Yellow",
+#           "minimapIconSize": 2,
+#           "minimapIconShape": "Circle",
+#           "beam": true,
+#           "alertSound": true,
+#           "alertSoundSound": "2",
+#           "alertSoundVolume": 200
+#         }
+#       }
+#     },
+#     {
+#       "order": 4,
+#       "tier": "D",
+#       "name": "D-Tier",
+#       "hasChanges": false,
+#       "displayOptions": {
+#         "active": true,
+#         "hidden": false,
+#         "displayType": "Custom",
+#         "cosmeticOptions": {
+#           "highlight": true,
+#           "highlightColor": "White",
+#           "minimapIconSize": 2,
+#           "minimapIconShape": "Circle",
+#           "beam": true
+#         }
+#       }
+#     },
+#     {
+#       "order": 5,
+#       "tier": "E",
+#       "name": "E-Tier",
+#       "hasChanges": false,
+#       "displayOptions": {
+#         "active": true,
+#         "hidden": false,
+#         "displayType": "Custom",
+#         "cosmeticOptions": {}
+#       }
+#     },
+#     {
+#       "order": 6,
+#       "tier": "F",
+#       "name": "F-Tier",
+#       "hasChanges": false,
+#       "displayOptions": {
+#         "active": true,
+#         "hidden": true,
+#         "displayType": "Custom",
+#         "cosmeticOptions": {}
+#       }
+#     }
+#   ],
+#   "divCardTierCosmetics": [
+#     {
+#       "order": 0,
+#       "tier": "S",
+#       "name": "S-Tier",
+#       "hasChanges": false,
+#       "displayOptions": {
+#         "active": true,
+#         "hidden": false,
+#         "displayType": "Custom",
+#         "cosmeticOptions": {
+#           "highlight": true,
+#           "highlightColor": "Purple",
+#           "minimapIconSize": 0,
+#           "minimapIconShape": "Circle",
+#           "beam": true,
+#           "backgroundColor": "#dbf5ffde",
+#           "borderColor": "#4f007aff",
+#           "textColor": "#4f007aff",
+#           "fontSize": 37,
+#           "alertSound": true,
+#           "alertSoundSound": "6",
+#           "alertSoundVolume": 300
+#         }
+#       }
+#     },
+#     {
+#       "order": 1,
+#       "tier": "A",
+#       "name": "A-Tier",
+#       "hasChanges": false,
+#       "displayOptions": {
+#         "active": true,
+#         "hidden": false,
+#         "displayType": "Custom",
+#         "cosmeticOptions": {
+#           "highlight": true,
+#           "highlightColor": "Red",
+#           "minimapIconSize": 1,
+#           "minimapIconShape": "Circle",
+#           "beam": true,
+#           "backgroundColor": "#dbf5ffde",
+#           "borderColor": "#990000ff",
+#           "textColor": "#990000ff",
+#           "fontSize": 37,
+#           "alertSound": true,
+#           "alertSoundSound": "6",
+#           "alertSoundVolume": 300
+#         }
+#       }
+#     },
+#     {
+#       "order": 2,
+#       "tier": "B",
+#       "name": "B-Tier",
+#       "hasChanges": false,
+#       "displayOptions": {
+#         "active": true,
+#         "hidden": false,
+#         "displayType": "Custom",
+#         "cosmeticOptions": {
+#           "highlight": true,
+#           "highlightColor": "Orange",
+#           "minimapIconSize": 2,
+#           "minimapIconShape": "Circle",
+#           "beam": true,
+#           "backgroundColor": "#dbf5ffde",
+#           "borderColor": "#7b430bff",
+#           "textColor": "#7b430bff",
+#           "fontSize": 37,
+#           "alertSound": true,
+#           "alertSoundSound": "2",
+#           "alertSoundVolume": 200
+#         }
+#       }
+#     },
+#     {
+#       "order": 3,
+#       "tier": "C",
+#       "name": "C-Tier",
+#       "hasChanges": false,
+#       "displayOptions": {
+#         "active": true,
+#         "hidden": false,
+#         "displayType": "Custom",
+#         "cosmeticOptions": {
+#           "highlight": true,
+#           "highlightColor": "Yellow",
+#           "minimapIconSize": 2,
+#           "minimapIconShape": "Circle",
+#           "beam": true,
+#           "alertSound": true,
+#           "alertSoundSound": "2",
+#           "alertSoundVolume": 200
+#         }
+#       }
+#     },
+#     {
+#       "order": 4,
+#       "tier": "D",
+#       "name": "D-Tier",
+#       "hasChanges": false,
+#       "displayOptions": {
+#         "active": true,
+#         "hidden": false,
+#         "displayType": "Custom",
+#         "cosmeticOptions": {
+#           "highlight": true,
+#           "highlightColor": "White",
+#           "minimapIconSize": 2,
+#           "minimapIconShape": "Circle",
+#           "beam": true
+#         }
+#       }
+#     },
+#     {
+#       "order": 5,
+#       "tier": "E",
+#       "name": "E-Tier",
+#       "hasChanges": false,
+#       "displayOptions": {
+#         "active": true,
+#         "hidden": false,
+#         "displayType": "Custom",
+#         "cosmeticOptions": {}
+#       }
+#     },
+#     {
+#       "order": 6,
+#       "tier": "F",
+#       "name": "F-Tier",
+#       "hasChanges": false,
+#       "displayOptions": {
+#         "active": true,
+#         "hidden": true,
+#         "displayType": "Custom",
+#         "cosmeticOptions": {}
+#       }
+#     }
+#   ],
+#   "uniqueTierCosmetics": [
+#     {
+#       "order": 0,
+#       "uniqueTier": "Excellent",
+#       "name": "Excellent",
+#       "hasChanges": false,
+#       "displayOptions": {
+#         "active": true,
+#         "hidden": false,
+#         "displayType": "Custom",
+#         "cosmeticOptions": {
+#           "highlight": true,
+#           "highlightColor": "Brown",
+#           "minimapIconSize": 0,
+#           "minimapIconShape": "Kite",
+#           "beam": true,
+#           "backgroundColor": "#af6025f0",
+#           "borderColor": "#351e0eff",
+#           "textColor": "#351e0eff",
+#           "fontSize": 37,
+#           "alertSound": true,
+#           "alertSoundSound": "6",
+#           "alertSoundVolume": 300
+#         }
+#       }
+#     },
+#     {
+#       "order": 1,
+#       "uniqueTier": "Good",
+#       "name": "Good",
+#       "hasChanges": false,
+#       "displayOptions": {
+#         "active": true,
+#         "hidden": false,
+#         "displayType": "Custom",
+#         "cosmeticOptions": {
+#           "highlight": true,
+#           "highlightColor": "Brown",
+#           "minimapIconSize": 1,
+#           "minimapIconShape": "Kite",
+#           "beam": true,
+#           "backgroundColor": "#af6025f0",
+#           "borderColor": "#351e0eff",
+#           "textColor": "#351e0eff",
+#           "fontSize": 37,
+#           "alertSound": true,
+#           "alertSoundSound": "2",
+#           "alertSoundVolume": 200
+#         }
+#       }
+#     },
+#     {
+#       "order": 2,
+#       "uniqueTier": "Potential",
+#       "name": "Potential",
+#       "hasChanges": false,
+#       "displayOptions": {
+#         "active": true,
+#         "hidden": false,
+#         "displayType": "Custom",
+#         "cosmeticOptions": {
+#           "highlight": true,
+#           "highlightColor": "Brown",
+#           "minimapIconSize": 2,
+#           "minimapIconShape": "Kite",
+#           "beam": true
+#         }
+#       }
+#     },
+#     {
+#       "order": 3,
+#       "uniqueTier": "Restricted",
+#       "name": "Restricted",
+#       "hasChanges": false,
+#       "displayOptions": {
+#         "active": true,
+#         "hidden": false,
+#         "displayType": "Custom",
+#         "cosmeticOptions": {
+#           "highlight": true,
+#           "highlightColor": "Brown",
+#           "minimapIconSize": 2,
+#           "minimapIconShape": "Kite",
+#           "beam": true
+#         }
+#       }
+#     },
+#     {
+#       "order": 4,
+#       "uniqueTier": "Other",
+#       "name": "Other",
+#       "hasChanges": false,
+#       "displayOptions": {
+#         "active": true,
+#         "hidden": false,
+#         "displayType": "Custom",
+#         "cosmeticOptions": {
+#           "highlight": true,
+#           "highlightColor": "Brown",
+#           "minimapIconSize": 2,
+#           "minimapIconShape": "Kite",
+#           "beam": true
+#         }
+#       }
+#     }
+#   ],
+#   "chanceBaseTierCosmetics": [
+#     {
+#       "order": 0,
+#       "chanceBaseTier": "Searching",
+#       "name": "Searching",
+#       "hasChanges": false,
+#       "displayOptions": {
+#         "active": false,
+#         "hidden": false,
+#         "displayType": "Custom",
+#         "cosmeticOptions": {
+#           "highlight": true,
+#           "highlightColor": "Brown",
+#           "minimapIconSize": 2,
+#           "minimapIconShape": "Kite",
+#           "beam": true
+#         }
+#       }
+#     },
+#     {
+#       "order": 1,
+#       "chanceBaseTier": "Potential",
+#       "name": "Potential",
+#       "hasChanges": false,
+#       "displayOptions": {
+#         "active": false,
+#         "hidden": false,
+#         "displayType": "Custom",
+#         "cosmeticOptions": {
+#           "highlight": true,
+#           "highlightColor": "Brown",
+#           "minimapIconSize": 2,
+#           "minimapIconShape": "Kite",
+#           "beam": true,
+#           "temp": true
+#         }
+#       }
+#     }
+#   ],
+#   "equipmentTierCosmetics": [
+#     {
+#       "order": 0,
+#       "tier": "S",
+#       "name": "S-Tier",
+#       "hasChanges": false,
+#       "displayOptions": {
+#         "active": true,
+#         "hidden": false,
+#         "displayType": "Custom",
+#         "cosmeticOptions": {
+#           "highlight": true,
+#           "highlightColor": "Purple",
+#           "minimapIconSize": 0,
+#           "minimapIconShape": "Kite",
+#           "beam": true,
+#           "alertSound": true,
+#           "alertSoundSound": "6",
+#           "alertSoundVolume": 300
+#         }
+#       }
+#     },
+#     {
+#       "order": 1,
+#       "tier": "A",
+#       "name": "A-Tier",
+#       "hasChanges": false,
+#       "displayOptions": {
+#         "active": true,
+#         "hidden": false,
+#         "displayType": "Custom",
+#         "cosmeticOptions": {
+#           "highlight": true,
+#           "highlightColor": "Red",
+#           "minimapIconSize": 1,
+#           "minimapIconShape": "Kite",
+#           "beam": true,
+#           "alertSound": true,
+#           "alertSoundSound": "6",
+#           "alertSoundVolume": 300
+#         }
+#       }
+#     },
+#     {
+#       "order": 2,
+#       "tier": "B",
+#       "name": "B-Tier",
+#       "hasChanges": false,
+#       "displayOptions": {
+#         "active": true,
+#         "hidden": false,
+#         "displayType": "Custom",
+#         "cosmeticOptions": {
+#           "highlight": true,
+#           "highlightColor": "Orange",
+#           "minimapIconSize": 2,
+#           "minimapIconShape": "Kite",
+#           "beam": true,
+#           "alertSound": true,
+#           "alertSoundSound": "2",
+#           "alertSoundVolume": 200
+#         }
+#       }
+#     },
+#     {
+#       "order": 3,
+#       "tier": "C",
+#       "name": "C-Tier",
+#       "hasChanges": false,
+#       "displayOptions": {
+#         "active": true,
+#         "hidden": false,
+#         "displayType": "Custom",
+#         "cosmeticOptions": {
+#           "highlight": true,
+#           "highlightColor": "Yellow",
+#           "minimapIconSize": 2,
+#           "minimapIconShape": "Kite",
+#           "beam": true,
+#           "alertSound": true,
+#           "alertSoundSound": "2",
+#           "alertSoundVolume": 200
+#         }
+#       }
+#     },
+#     {
+#       "order": 4,
+#       "tier": "D",
+#       "name": "D-Tier",
+#       "hasChanges": false,
+#       "displayOptions": {
+#         "active": true,
+#         "hidden": false,
+#         "displayType": "Custom",
+#         "cosmeticOptions": {
+#           "highlight": true,
+#           "highlightColor": "White",
+#           "minimapIconSize": 2,
+#           "minimapIconShape": "Kite",
+#           "beam": true
+#         }
+#       }
+#     },
+#     {
+#       "order": 5,
+#       "tier": "E",
+#       "name": "E-Tier",
+#       "hasChanges": false,
+#       "displayOptions": {
+#         "active": true,
+#         "hidden": false,
+#         "displayType": "Custom",
+#         "cosmeticOptions": {
+#           "minimapIconShape": "Kite"
+#         }
+#       }
+#     }
+#   ],
+#   "divCardCosmeticsSameAsTierCosmetics": false,
+#   "divCardCosmeticsSameAsTierCosmeticsOverrides": {
+#     "name": "Divination Cards",
+#     "displayOptions": {
+#       "active": false,
+#       "cosmeticOptions": {
+#         "minimapIconShape": "Square"
+#       },
+#       "hidden": false,
+#       "displayType": "ItemTypeOverrides"
+#     }
+#   },
+#   "equipmentCosmeticsSameAsTierCosmetics": false,
+#   "equipmentCosmeticsSameAsTierCosmeticsOverrides": {
+#     "name": "Equipment",
+#     "displayOptions": {
+#       "active": true,
+#       "cosmeticOptions": {
+#         "minimapIconShape": "Kite"
+#       },
+#       "hidden": false,
+#       "displayType": "ItemTypeOverrides"
+#     }
+#   },
+#   "freeRulesTop": null,
+#   "freeRulesBottom": null,
+#   "customCurrencyTiers": [],
+#   "customGearTiers": [],
+#   "customUniqueTiers": [],
+#   "customChanceBaseTiers": [],
+#   "customModTiers": [],
+#   "customEquipmentTiers": [],
+#   "customModItemCategories": [],
+#   "cosmeticSettings": {
+#     "stackedGeneralCurrencyPromotionEnabled": true,
+#     "stackedGeneralCurrencyOneTierThreshold": 3,
+#     "stackedGeneralCurrencyTwoTiersThreshold": 10,
+#     "stackedGeneralCurrencyNeverPromote": [
+#       "Rogue's Marker"
+#     ],
+#     "stackedHiddenCurrencyPromotionEnabled": true,
+#     "stackedHiddenCurrencyOneTierThreshold": 5,
+#     "stackedHiddenCurrencyTwoTiersThreshold": 50,
+#     "stackedHiddenCurrencyNeverHighlight": false,
+#     "hiddenGearSmallAndTransparent": true,
+#     "hiddenJewellerySmallAndTransparent": false,
+#     "hiddenFlaskSmallAndTransparent": false
+#   },
+#   "league": true,
+#   "hardcore": false,
+#   "ssf": false,
+#   "economy": "League",
+#   "tieringMode": "Early",
+#   "tieringModeCustom": [
+#     {
+#       "tier": "S",
+#       "value": 5,
+#       "baseCurrency": "Divine Orb"
+#     },
+#     {
+#       "tier": "A",
+#       "value": 0.75,
+#       "baseCurrency": "Divine Orb"
+#     },
+#     {
+#       "tier": "B",
+#       "value": 10,
+#       "baseCurrency": "Chaos Orb"
+#     },
+#     {
+#       "tier": "C",
+#       "value": 2.5,
+#       "baseCurrency": "Chaos Orb"
+#     },
+#     {
+#       "tier": "D",
+#       "value": 0.5,
+#       "baseCurrency": "Chaos Orb"
+#     },
+#     {
+#       "tier": "E",
+#       "value": 0.1,
+#       "baseCurrency": "Chaos Orb"
+#     },
+#     {
+#       "tier": "F",
+#       "value": 0,
+#       "baseCurrency": "Chaos Orb"
+#     }
+#   ],
+#   "uniquesTieringMode": "Normal",
+#   "uniquesTieringModeCustom": [
+#     {
+#       "tier": "Excellent",
+#       "value": 200,
+#       "baseCurrency": "Exalted Orb"
+#     },
+#     {
+#       "tier": "Good",
+#       "value": 20,
+#       "baseCurrency": "Exalted Orb"
+#     },
+#     {
+#       "tier": "Other",
+#       "value": 0,
+#       "baseCurrency": "Exalted Orb"
+#     }
+#   ],
+#   "gearTieringMode": "Normal",
+#   "equipmentTieringMode": "Subtle",
+#   "progressPreset": "presetEarlyCampaign1",
+#   "classPreset": "Warrior",
+#   "cosmeticPresets": {
+#     "labelSize": "larger",
+#     "labelColor": "accentTiered",
+#     "startingTier": "bTier",
+#     "defaultLabelSize": "default"
+#   },
+#   "sectionVisibility": {
+#     "leagueStart": true,
+#     "flasks": true,
+#     "currency": true,
+#     "uniques": false,
+#     "other": false,
+#     "myEquipment": true,
+#     "otherEquipment": false,
+#     "remainingEquipment": true
+#   },
+#   "groupVisibility": {
+#     "showOtherFlaskFilters": false,
+#     "showRemainingFlaskFilters": false,
+#     "showCurrencyFilters": true,
+#     "showCurrencyStackSettings": false,
+#     "showValuableUniquesFilters": true,
+#     "showSpecialUniquesFilters": true,
+#     "showRemainingUniquesFilters": true,
+#     "showChanceBaseFilters": true,
+#     "showGearCraftingBasesHighlights": false,
+#     "showJewelleryCraftingBasesHighlights": false,
+#     "showIdentifiedItemsHighlights": false,
+#     "showIdentifiedItemConfigurations": false,
+#     "showOtherHighlights": true,
+#     "showJewelleryHighlights": false,
+#     "showRemainingEquipmentFilters": true,
+#     "showLevelingFilters": true,
+#     "showVendorRecipeFiltersPoe1": false,
+#     "showSalvagingGearFiltersPoe2": true,
+#     "showTieredGearFilters": true,
+#     "showTieredJewelleryFilters": true,
+#     "showExceptionalGearFilters": false,
+#     "showInfluenceFilters": false,
+#     "showMyWeaponFilters": false,
+#     "showMyArmourFilters": false,
+#     "showMyJewelleryFilters": true,
+#     "showMyJewelFilters": true,
+#     "showMyFlasksFilters": false,
+#     "showDynamicFilters": true,
+#     "showGemHighlights": true,
+#     "showFreeTextRules": true
+#   },
+#   "migrationHistory": [
+#     {
+#       "source": "active",
+#       "oldVersion": "142",
+#       "newVersion": "161",
+#       "ts": "2026-05-30T03:24:37.465Z",
+#       "success": true
+#     }
+#   ],
+#   "clusterJewelTieringMode": "Normal",
+#   "clusterJewelTieringModeCustom": [
+#     {
+#       "tier": "Excellent",
+#       "value": 75,
+#       "baseCurrency": "Chaos Orb"
+#     },
+#     {
+#       "tier": "Good",
+#       "value": 25,
+#       "baseCurrency": "Chaos Orb"
+#     },
+#     {
+#       "tier": "Other",
+#       "value": 0,
+#       "baseCurrency": "Chaos Orb"
+#     }
+#   ],
+#   "showClusterJewelBasesMinItemLevel": 1,
+#   "ruthless": false,
+#   "showTopTierExceptionalSupportGems": true,
+#   "showOtherExceptionalSupportGems": true,
+#   "showImbuedGems": true,
+#   "showAnointedAmulets": true,
+#   "showCorruptedImplicitJewellery": true,
+#   "showCorruptedImplicitJewelleryClasses": [
+#     "All"
+#   ],
+#   "showCorruptedImplicitJewelleryMinRarity": "Rare",
+#   "showCorruptedImplicitJewelleryMinImplicits": 2,
+#   "showHeistEnchantedBlueprints": true,
+#   "showHeistEnchantedContracts": true,
+#   "showLevelingGearMaxAreaLevel": 70,
+#   "showHighDustValueUniques": false,
+#   "showClassSpecificUniquesForClasses": [
+#     "Warrior"
+#   ],
+#   "customRuleStyles": [
+#     {
+#       "ruleId": "uniques-exceptional",
+#       "custom": false,
+#       "partial": false,
+#       "options": {
+#         "highlight": true,
+#         "highlightColor": "Brown",
+#         "minimapIconSize": 2,
+#         "minimapIconShape": "Kite",
+#         "beam": true
+#       }
+#     },
+#     {
+#       "ruleId": "uniques-small",
+#       "custom": false,
+#       "partial": false,
+#       "options": {
+#         "highlight": true,
+#         "highlightColor": "White",
+#         "minimapIconSize": 2,
+#         "minimapIconShape": "Circle",
+#         "beam": true
+#       }
+#     },
+#     {
+#       "ruleId": "uniques-foulborn",
+#       "custom": false,
+#       "partial": false,
+#       "options": {
+#         "highlight": true,
+#         "highlightColor": "Purple",
+#         "minimapIconSize": 2,
+#         "minimapIconShape": "Kite",
+#         "beam": true
+#       }
+#     },
+#     {
+#       "ruleId": "uniques-maps",
+#       "custom": false,
+#       "partial": false,
+#       "options": {
+#         "highlight": true,
+#         "highlightColor": "Brown",
+#         "minimapIconSize": 2,
+#         "minimapIconShape": "Diamond",
+#         "beam": true
+#       }
+#     },
+#     {
+#       "ruleId": "uniques-vaal",
+#       "custom": false,
+#       "partial": false,
+#       "options": {
+#         "highlight": true,
+#         "highlightColor": "Red",
+#         "minimapIconSize": 2,
+#         "minimapIconShape": "Kite",
+#         "beam": true
+#       }
+#     },
+#     {
+#       "ruleId": "uniques-vaal-mod",
+#       "custom": false,
+#       "partial": false,
+#       "options": {
+#         "highlight": true,
+#         "highlightColor": "Purple",
+#         "minimapIconSize": 2,
+#         "minimapIconShape": "Kite",
+#         "beam": true
+#       }
+#     },
+#     {
+#       "ruleId": "uniques-raven-touched",
+#       "custom": false,
+#       "partial": false,
+#       "options": {
+#         "highlight": true,
+#         "beam": true,
+#         "alertSound": true,
+#         "alertSoundSound": "2",
+#         "highlightColor": "Grey",
+#         "minimapIconSize": 2,
+#         "minimapIconShape": "Kite"
+#       }
+#     },
+#     {
+#       "ruleId": "quest-items",
+#       "custom": false,
+#       "partial": false,
+#       "options": {
+#         "highlight": true,
+#         "highlightColor": "Green",
+#         "minimapIconSize": 2,
+#         "minimapIconShape": "Kite",
+#         "beam": true,
+#         "alertSound": true,
+#         "alertSoundSound": "2",
+#         "alertSoundVolume": 200
+#       }
+#     },
+#     {
+#       "ruleId": "gear-hidden-vendoring-rares",
+#       "custom": false,
+#       "partial": false,
+#       "options": {
+#         "backgroundColor": "rgba(0, 0, 0, 0.6)",
+#         "textColor": "rgba(254,224,85,0.6)"
+#       }
+#     },
+#     {
+#       "ruleId": "gear-hidden-vendoring-magic",
+#       "custom": false,
+#       "partial": false,
+#       "options": {
+#         "backgroundColor": "rgba(0, 0, 0, 0.6)",
+#         "textColor": "rgba(122,151,254,0.6)"
+#       }
+#     },
+#     {
+#       "ruleId": "trial-gold-key",
+#       "custom": false,
+#       "partial": false,
+#       "options": {
+#         "highlight": true,
+#         "beam": true,
+#         "alertSound": true,
+#         "alertSoundSound": "2",
+#         "highlightColor": "Orange",
+#         "minimapIconSize": 2,
+#         "minimapIconShape": "Kite"
+#       }
+#     },
+#     {
+#       "ruleId": "trial-silver-key",
+#       "custom": false,
+#       "partial": false,
+#       "options": {
+#         "highlight": true,
+#         "beam": true,
+#         "alertSound": true,
+#         "alertSoundSound": "2",
+#         "highlightColor": "Yellow",
+#         "minimapIconSize": 2,
+#         "minimapIconShape": "Kite"
+#       }
+#     },
+#     {
+#       "ruleId": "trial-bronze-key",
+#       "custom": false,
+#       "partial": false,
+#       "options": {
+#         "highlight": true,
+#         "beam": true,
+#         "highlightColor": "White",
+#         "minimapIconSize": 2,
+#         "minimapIconShape": "Kite"
+#       }
+#     }
+#   ],
+#   "showExceptionalUniques": true,
+#   "showExceptionalUniquesMinQuality": 21,
+#   "showSmallUniques": true,
+#   "showSmallUniquesMaxSize": "JewelleryOnly",
+#   "showFoulbornUniques": true,
+#   "showUniqueMaps": true,
+#   "showVaalUniques": true,
+#   "showVaalModUniques": true,
+#   "showQuestItems": true,
+#   "hideAllRemainingUniques": false,
+#   "showLevelingGearAllMagicRareBoots": true,
+#   "showLevelingGearAllMagicRareBootsMaxAreaLevel": 20,
+#   "showTrialKeys": true,
+#   "showTrialItemTypes": [
+#     "All"
+#   ],
+#   "hideOtherTrialItems": false,
+#   "customRuleGroups": [
+#     {
+#       "name": "Default",
+#       "isDefault": true,
+#       "active": true,
+#       "order": 0,
+#       "rules": []
+#     }
+#   ],
+#   "customCosmeticRuleGroups": [
+#     {
+#       "name": "Default",
+#       "isDefault": true,
+#       "active": true,
+#       "order": 0,
+#       "rules": []
+#     }
+#   ],
+#   "showAllIdentifiedItems": true,
+#   "showLevelingVerisium": true,
+#   "hideVerisium": false,
+#   "hideVerisiumLowerThan": 1,
+#   "showLargeVerisiumStacks": true,
+#   "showLargeVerisiumStacksMinStackSize": 5,
+#   "showHugeVerisiumStacks": true,
+#   "showHugeVerisiumStacksMinStackSize": 15,
+#   "verisiumStyleOverride": {
+#     "name": "Verisium",
+#     "displayOptions": {
+#       "active": true,
+#       "cosmeticOptions": {
+#         "minimapIconShape": "Star"
+#       },
+#       "hidden": false,
+#       "displayType": "ItemTypeOverrides"
+#     }
+#   }
+# }
+# [[Config End]]
+#######################################################

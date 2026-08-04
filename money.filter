@@ -1,0 +1,114 @@
+Show # Excellent Uniques (uniques-excellent)
+  Rarity == Unique
+  PlayEffect Brown
+  MinimapIcon 1 Brown Kite
+  SetFontSize 37
+  PlayAlertSound 6 300
+
+#######################################################
+### Currency
+#######################################################
+
+Show # S-Tier Currency (currency)
+Class == "Stackable Currency"
+  BaseType == "Greater Chaos Orb" "Perfect Chaos Orb" "Mirror of Kalandra" "Hinekora's Lock" "Perfect Exalted Orb" "Perfect Jeweller's Orb" "Divine Orb" "Albino Rhoa Feather" "Architect's Orb" "Crystallised Corruption" "Core Destabiliser" "Ancient Infuser" "Vaal Cultivation Orb" "Orb of Extraction" "Orb of Annulment" "Fracturing Orb" "Vaal Blacksmith's Infuser" "Vaal Arcanist's Infuser" "Vaal Catalysing Infuser" "Vaal Armourer's Infuser" "Shattered Triskelion" "Medved's Crest of the Circle" "Vorana's Crest of the Scythe" "Uhtred's Crest of the Chalice" "Olroth's Crest of the Sun" "Cryptic Key"
+  PlayEffect Purple
+  MinimapIcon 1 Purple Circle
+  SetTextColor 79 0 122 255
+  SetBackgroundColor 237 233 222 230
+  SetBorderColor 79 0 122 255
+  SetFontSize 37
+  PlayAlertSound 6 300
+
+Show # Gold Stack
+  Class == "Stackable Currency"
+  BaseType == "Gold"
+  SetTextColor 255 255 0
+
+Show # Large Gold Stack
+  Class == "Stackable Currency"
+  SetTextColor 0 255 0
+
+Show
+  Corrupted True
+  SetTextColor 255 0 0
+
+#######################################################
+### Map Rules
+#######################################################
+
+Show # Rare Waystones (waystones-rare)
+  BaseType "Waystone"
+  Rarity == Rare
+  PlayEffect Orange
+  MinimapIcon 2 Orange Diamond
+  PlayAlertSound 2 200
+
+Show # Other Waystones (waystones-other)
+  BaseType "Waystone"
+  Rarity <= Magic
+  PlayEffect Yellow
+  MinimapIcon 2 Yellow Diamond
+  PlayAlertSound 2 200
+
+#######################################################
+### Tablets
+#######################################################
+
+Show
+  Class == "Tablet"
+  PlayEffect Yellow
+  MinimapIcon 1 Yellow Diamond
+  SetTextColor 255 255 0 255
+  SetBackgroundColor 237 233 222 230
+  SetBorderColor 255 255 0 255
+  SetFontSize 37
+  PlayAlertSound 6 300
+
+#######################################################
+### Flasks
+#######################################################
+
+Hide # Life and Mana Flasks - Lesser and Medium (flask-leveling-life-mana)
+  Class == "Life Flasks" "Mana Flasks"
+  BaseType "Lesser" "Medium"
+  Quality 0
+  Rarity <= Magic
+  AreaLevel >= 15
+
+Hide # Life and Mana Flasks - Grand and Greater (flask-leveling-life-mana)
+  Class == "Life Flasks" "Mana Flasks"
+  BaseType "Grand" "Greater"
+  Quality 0
+  Rarity <= Magic
+  AreaLevel >= 25
+
+Hide # Life and Mana Flasks - Giant (flask-leveling-life-mana)
+  Class == "Life Flasks" "Mana Flasks"
+  BaseType "Giant"
+  Quality 0
+  Rarity <= Magic
+  AreaLevel >= 32
+
+Hide # Life and Mana Flasks - Colossal (flask-leveling-life-mana)
+  Class == "Life Flasks" "Mana Flasks"
+  BaseType "Colossal"
+  Quality 0
+  Rarity <= Magic
+  AreaLevel >= 42
+
+Hide # Life and Mana Flasks - Gargantuan (flask-leveling-life-mana)
+  Class == "Life Flasks" "Mana Flasks"
+  BaseType "Gargantuan"
+  Quality 0
+  Rarity <= Magic
+  AreaLevel >= 52
+
+Hide # Life and Mana Flasks - Transcendent (flask-leveling-life-mana)
+  Class == "Life Flasks" "Mana Flasks"
+  BaseType "Transcendent"
+  Quality 0
+  Rarity <= Magic
+  AreaLevel >= 62
+
+Show
