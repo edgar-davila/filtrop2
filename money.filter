@@ -25,13 +25,81 @@ Show # Gold Stack
   BaseType == "Gold"
   SetTextColor 255 255 0
 
-Show # Large Gold Stack
-  Class == "Stackable Currency"
-  SetTextColor 0 255 0
-
 Show
   Corrupted True
   SetTextColor 255 0 0
+
+#######################################################
+### Abyss
+#######################################################
+
+Show
+  BaseType "Abyss Tablet"
+  PlayEffect Green
+  MinimapIcon 1 Green Diamond
+  SetTextColor 0 255 0 255
+  SetBackgroundColor 40 40 40 230
+  SetBorderColor 0 255 0 255
+  SetFontSize 37
+  PlayAlertSound 6 300
+
+Show
+  Class == "Stackable Currency"
+  BaseType "Collarbone" "Jawbone" "Rib" "Cranium"
+  SetTextColor 0 255 0 255
+  SetBackgroundColor 40 40 40 230
+  SetBorderColor 0 255 0 255
+
+Show
+  BaseType "Gaze"
+  SetTextColor 0 255 0 255
+  SetBackgroundColor 40 40 40 230
+  SetBorderColor 0 255 0 255
+
+#######################################################
+### Delirium
+#######################################################
+
+Show
+  BaseType "Delirium Tablet"
+  PlayEffect White
+  MinimapIcon 1 White Diamond
+  SetTextColor 255 255 255 255
+  SetBackgroundColor 40 40 40 230
+  SetBorderColor 255 0 255 255
+  SetFontSize 37
+  PlayAlertSound 6 300
+
+Show
+  Class == "Stackable Currency"
+  BaseType "Liquid" "Simulacrum Splinter"
+  SetTextColor 255 255 255 255
+  SetBackgroundColor 40 40 40 230
+  SetBorderColor 255 0 255 255
+
+Show
+  Class == "Amulets"
+  BaseType "Distorted" "Twisted"
+  SetTextColor 255 255 255 255
+  SetBackgroundColor 40 40 40 230
+  SetBorderColor 255 0 255 255
+
+#######################################################
+### Expedition
+#######################################################
+
+Show
+  Class == "Stackable Currency"
+  BaseType "Alloy" "Verisium"
+  SetTextColor 0 0 255 255
+  SetBackgroundColor 200 200 200 230
+  SetBorderColor 0 0 255 255
+
+Show
+  Class == "Augment"
+  SetTextColor 0 0 255 255
+  SetBackgroundColor 200 200 200 230
+  SetBorderColor 0 0 255 255
 
 #######################################################
 ### Map Rules
@@ -60,10 +128,18 @@ Show
   PlayEffect Yellow
   MinimapIcon 1 Yellow Diamond
   SetTextColor 255 255 0 255
-  SetBackgroundColor 237 233 222 230
+  SetBackgroundColor 40 40 40 230
   SetBorderColor 255 255 0 255
   SetFontSize 37
   PlayAlertSound 6 300
+
+#######################################################
+### Other Currency
+#######################################################
+
+Show # Other Currency
+  Class == "Stackable Currency"
+  SetBorderColor 255 255 0
 
 #######################################################
 ### Flasks
