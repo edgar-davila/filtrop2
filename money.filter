@@ -30,13 +30,34 @@ Show
   SetTextColor 255 0 0
 
 #######################################################
+### Ritual
+#######################################################
+
+Show
+  BaseType "Ritual Tablet"
+  PlayEffect Red
+  MinimapIcon 1 Red Square
+  SetTextColor 255 0 0 255
+  SetBackgroundColor 40 40 40 230
+  SetBorderColor 255 0 0 255
+  SetFontSize 37
+  PlayAlertSound 6 300
+
+
+Show
+  BaseType "An Audience with the King"
+  SetTextColor 255 0 0 255
+  SetBackgroundColor 40 40 40 230
+  SetBorderColor 255 0 0 255
+
+#######################################################
 ### Abyss
 #######################################################
 
 Show
   BaseType "Abyss Tablet"
   PlayEffect Green
-  MinimapIcon 1 Green Diamond
+  MinimapIcon 1 Green Square
   SetTextColor 0 255 0 255
   SetBackgroundColor 40 40 40 230
   SetBorderColor 0 255 0 255
@@ -46,6 +67,12 @@ Show
 Show
   Class == "Stackable Currency"
   BaseType "Collarbone" "Jawbone" "Rib" "Cranium"
+  SetTextColor 0 255 0 255
+  SetBackgroundColor 40 40 40 230
+  SetBorderColor 0 255 0 255
+
+Show
+  Class == "Omen"
   SetTextColor 0 255 0 255
   SetBackgroundColor 40 40 40 230
   SetBorderColor 0 255 0 255
@@ -63,7 +90,7 @@ Show
 Show
   BaseType "Delirium Tablet"
   PlayEffect White
-  MinimapIcon 1 White Diamond
+  MinimapIcon 1 White Square
   SetTextColor 255 255 255 255
   SetBackgroundColor 40 40 40 230
   SetBorderColor 255 0 255 255
@@ -87,6 +114,16 @@ Show
 #######################################################
 ### Expedition
 #######################################################
+
+Show
+  BaseType "Expedition Tablet"
+  PlayEffect Blue
+  MinimapIcon 1 Blue Square
+  SetTextColor 0 0 255 255
+  SetBackgroundColor 200 200 200 230
+  SetBorderColor 0 0 255 255
+  SetFontSize 37
+  PlayAlertSound 6 300
 
 Show
   Class == "Stackable Currency"
@@ -126,7 +163,7 @@ Show # Other Waystones (waystones-other)
 Show
   Class == "Tablet"
   PlayEffect Yellow
-  MinimapIcon 1 Yellow Diamond
+  MinimapIcon 1 Yellow Square
   SetTextColor 255 255 0 255
   SetBackgroundColor 40 40 40 230
   SetBorderColor 255 255 0 255
