@@ -43,7 +43,6 @@ Show
   SetFontSize 37
   PlayAlertSound 6 300
 
-
 Show
   BaseType "An Audience with the King"
   SetTextColor 255 0 0 255
