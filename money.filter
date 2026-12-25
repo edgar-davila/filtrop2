@@ -5,6 +5,11 @@ Show # Excellent Uniques (uniques-excellent)
   SetFontSize 37
   PlayAlertSound 6 300
 
+Show # Normal Utility Belts
+  Rarity == Normal
+  BaseType == "Utility Belt"
+  SetBorderColor 255 165 0 255
+
 #######################################################
 ### Currency
 #######################################################
@@ -28,6 +33,22 @@ Show # Gold Stack
 Show
   Corrupted True
   SetTextColor 255 0 0
+
+#######################################################
+### Jewels
+#######################################################
+
+Show
+  BaseType == "Sapphire"
+  SetBorderColor 0 0 255 255
+
+Show
+  BaseType == "Ruby"
+  SetBorderColor 255 0 0 255
+
+Show
+  BaseType == "Emerald"
+  SetBorderColor 0 255 0 255
 
 #######################################################
 ### Ritual
