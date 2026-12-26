@@ -132,6 +132,34 @@ Show
   SetBorderColor 255 0 255 255
 
 #######################################################
+### Breach
+#######################################################
+
+Show
+  BaseType "Breach Tablet"
+  PlayEffect Purple
+  MinimapIcon 1 Purple Square
+  SetTextColor 255 0 255 255
+  SetBackgroundColor 40 40 40 230
+  SetBorderColor 255 0 255 255
+  SetFontSize 37
+  PlayAlertSound 6 300
+
+Show
+  Class == "Stackable Currency"
+  BaseType "Breach Splinter"
+  SetTextColor 255 0 255 255
+  SetBackgroundColor 40 40 40 230
+  SetBorderColor 255 0 255 255
+
+Show
+  Class == "Wombgifts"
+  SetFontSize 37
+  SetTextColor 255 0 255 255
+  SetBackgroundColor 40 40 40 230
+  SetBorderColor 255 0 255 255
+
+#######################################################
 ### Expedition
 #######################################################
 
@@ -197,6 +225,14 @@ Show
 Show # Other Currency
   Class == "Stackable Currency"
   SetBorderColor 255 255 0
+
+#######################################################
+### Charms
+#######################################################
+
+Show
+  Class == "Charm"
+  SetBorderColor 255 255 255 255
 
 #######################################################
 ### Flasks
