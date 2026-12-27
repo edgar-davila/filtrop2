@@ -11,6 +11,60 @@ Show # Normal Utility Belts
   SetBorderColor 255 165 0 255
 
 #######################################################
+### Exceptional
+#######################################################
+
+Show
+  Quality >= 20
+  SetTextColor 79 0 122 255
+  SetBackgroundColor 237 233 222 230
+  SetBorderColor 79 0 122 255
+  SetFontSize 37
+  PlayAlertSound 1 300
+  PlayEffect Purple
+  MinimapIcon 0 Purple Diamond
+
+Show
+  Corrupted False
+  Sockets >= 3
+  Rarity Normal
+  Class == "Body Armours" "Bows" "Crossbows" "Quarterstaves" "Staves" "Talismans" "Traps" "Two Hand Maces" "Two Hand Swords"
+  BaseType == "Aberrant Sledge" "Abyss Tablet" "Aeonic Quarterstaff" "Amethyst Charm" "Anemic Flask" "Array Buckler" "Ashbark Talisman" "Blacksteel Tower Shield" "Brimmed Helm" "Chain Tiara" "Commander Sword" "Composite Bow" "Condemned Talisman" "Conqueror Plate" "Covetous Blade" "Crucible Tower Shield" "Cursed Blade" "Decorated Helm" "Deified Crest Shield" "Delirium Tablet" "Diamond" "Embroidered Gloves" "Emerald" "Engraved Bracers" "Featherweight Boots" "Fierce Greathelm" "Fine Bracers" "Gargantuan Mana Flask" "Garment" "Giant Maul" "Glass Shank" "Golden Charm" "Grand Manchettes" "Grand Regalia" "Heartwood Shortbow" "Heavy Crown" "Incense Relic" "Intricate Crest Shield" "Ironclad Vestments" "Lamellar Mail" "Lavish Crown" "Mail Belt" "Maji Platemail" "Morning Star" "Ornate Gauntlets" "Ornate Ringmail" "Perching Staff" "Plumed Cap" "Primed Quiver" "Primordial Blade" "Pyrophyte Staff" "Reckoner Jacket" "Ring" "Ritual Tablet" "Ruby" "Runic Fork" "Sacred Focus" "Sapphire" "Scalper's Jacket" "Searing Wand" "Shrine Sceptre" "Silver Charm" "Sombre Gloves" "Spired Greathelm" "Stocky Mitts" "Stoic Sceptre" "Stone Charm" "Temple Tablet" "Tethering Bands" "Thawing Charm" "Time-Lost Diamond" "Timeless Jewel" "Transcendent Mana Flask" "Trarthan Cannon" "Tribal Bow" "Trimmed Greaves" "Twilight Longsword" "Two-Stone Ring" "Ultimate Mana Flask" "Unset Ring" "Vampiric Longsword" "Vase Relic" "Vermeil Circlet" "Viper Cap" "Winged Dagger"
+  SetTextColor 79 0 122 255
+  SetBackgroundColor 237 233 222 230
+  SetBorderColor 79 0 122 255
+  SetFontSize 37
+  PlayAlertSound 1 300
+  PlayEffect Purple
+  MinimapIcon 0 Purple Diamond
+
+Show
+  Corrupted False
+  Sockets >= 2
+  Rarity Normal
+  Class == "Boots" "Bucklers" "Crest Shields" "Daggers" "Foci" "Gloves" "Helmets" "One Hand Maces" "One Hand Swords" "Sceptres" "Spears" "Targes" "Tower Shields" "Wands"
+  BaseType == "Aberrant Sledge" "Abyss Tablet" "Aeonic Quarterstaff" "Amethyst Charm" "Anemic Flask" "Array Buckler" "Ashbark Talisman" "Blacksteel Tower Shield" "Brimmed Helm" "Chain Tiara" "Commander Sword" "Composite Bow" "Condemned Talisman" "Conqueror Plate" "Covetous Blade" "Crucible Tower Shield" "Cursed Blade" "Decorated Helm" "Deified Crest Shield" "Delirium Tablet" "Diamond" "Embroidered Gloves" "Emerald" "Engraved Bracers" "Featherweight Boots" "Fierce Greathelm" "Fine Bracers" "Gargantuan Mana Flask" "Garment" "Giant Maul" "Glass Shank" "Golden Charm" "Grand Manchettes" "Grand Regalia" "Heartwood Shortbow" "Heavy Crown" "Incense Relic" "Intricate Crest Shield" "Ironclad Vestments" "Lamellar Mail" "Lavish Crown" "Mail Belt" "Maji Platemail" "Morning Star" "Ornate Gauntlets" "Ornate Ringmail" "Perching Staff" "Plumed Cap" "Primed Quiver" "Primordial Blade" "Pyrophyte Staff" "Reckoner Jacket" "Ring" "Ritual Tablet" "Ruby" "Runic Fork" "Sacred Focus" "Sapphire" "Scalper's Jacket" "Searing Wand" "Shrine Sceptre" "Silver Charm" "Sombre Gloves" "Spired Greathelm" "Stocky Mitts" "Stoic Sceptre" "Stone Charm" "Temple Tablet" "Tethering Bands" "Thawing Charm" "Time-Lost Diamond" "Timeless Jewel" "Transcendent Mana Flask" "Trarthan Cannon" "Tribal Bow" "Trimmed Greaves" "Twilight Longsword" "Two-Stone Ring" "Ultimate Mana Flask" "Unset Ring" "Vampiric Longsword" "Vase Relic" "Vermeil Circlet" "Viper Cap" "Winged Dagger"
+  SetTextColor 79 0 122 255
+  SetBackgroundColor 237 233 222 230
+  SetBorderColor 79 0 122 255
+  SetFontSize 37
+  PlayAlertSound 1 300
+  PlayEffect Purple
+  MinimapIcon 0 Purple Diamond
+
+#######################################################
+### Any Quality/Socket
+#######################################################
+
+Show
+  Quality >= 1
+  SetBorderColor 255 255 255 255
+
+Show
+  Sockets >= 1
+  SetBorderColor 255 255 255 255
+
+#######################################################
 ### Currency
 #######################################################
 
@@ -33,6 +87,32 @@ Show # Gold Stack
 Show
   Corrupted True
   SetTextColor 255 0 0
+
+#######################################################
+### Trials
+#######################################################
+
+Show
+  ItemLevel >= 60
+  BaseType == "Djinn Barya"
+  SetFontSize 42
+  SetTextColor 121 60 0 255
+  SetBorderColor 121 60 0 255
+  SetBackgroundColor 40 40 40 255
+  PlayAlertSound 2 300
+  PlayEffect Brown
+  MinimapIcon 1 Brown Hexagon
+
+Show
+  ItemLevel >= 65
+  BaseType == "Inscribed Ultimatum"
+  SetFontSize 42
+  SetTextColor 121 60 0 255
+  SetBorderColor 121 60 0 255
+  SetBackgroundColor 40 40 40 255
+  PlayAlertSound 2 300
+  PlayEffect Red
+  MinimapIcon 1 Red Hexagon
 
 #######################################################
 ### Jewels
