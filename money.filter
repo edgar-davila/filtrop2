@@ -21,8 +21,8 @@ Show
   SetBorderColor 79 0 122 255
   SetFontSize 37
   PlayAlertSound 1 300
-  PlayEffect Purple
-  MinimapIcon 0 Purple Diamond
+  PlayEffect Blue
+  MinimapIcon 0 Blue Diamond
 
 Show
   Corrupted False
@@ -35,8 +35,8 @@ Show
   SetBorderColor 79 0 122 255
   SetFontSize 37
   PlayAlertSound 1 300
-  PlayEffect Purple
-  MinimapIcon 0 Purple Diamond
+  PlayEffect Blue
+  MinimapIcon 0 Blue Diamond
 
 Show
   Corrupted False
@@ -49,8 +49,8 @@ Show
   SetBorderColor 79 0 122 255
   SetFontSize 37
   PlayAlertSound 1 300
-  PlayEffect Purple
-  MinimapIcon 0 Purple Diamond
+  PlayEffect Blue
+  MinimapIcon 0 Blue Diamond
 
 #######################################################
 ### Any Quality/Socket
@@ -70,7 +70,7 @@ Show
 
 Show # S-Tier Currency (currency)
 Class == "Stackable Currency"
-  BaseType == "Greater Chaos Orb" "Perfect Chaos Orb" "Mirror of Kalandra" "Hinekora's Lock" "Perfect Exalted Orb" "Perfect Jeweller's Orb" "Divine Orb" "Albino Rhoa Feather" "Architect's Orb" "Crystallised Corruption" "Core Destabiliser" "Ancient Infuser" "Vaal Cultivation Orb" "Orb of Extraction" "Orb of Annulment" "Fracturing Orb" "Vaal Blacksmith's Infuser" "Vaal Arcanist's Infuser" "Vaal Catalysing Infuser" "Vaal Armourer's Infuser" "Shattered Triskelion" "Medved's Crest of the Circle" "Vorana's Crest of the Scythe" "Uhtred's Crest of the Chalice" "Olroth's Crest of the Sun" "Cryptic Key"
+  BaseType == "Chaos Orb" "Greater Chaos Orb" "Perfect Chaos Orb" "Mirror of Kalandra" "Hinekora's Lock" "Perfect Exalted Orb" "Perfect Jeweller's Orb" "Divine Orb" "Albino Rhoa Feather" "Architect's Orb" "Crystallised Corruption" "Core Destabiliser" "Ancient Infuser" "Vaal Cultivation Orb" "Orb of Extraction" "Orb of Annulment" "Fracturing Orb" "Vaal Blacksmith's Infuser" "Vaal Arcanist's Infuser" "Vaal Catalysing Infuser" "Vaal Armourer's Infuser" "Shattered Triskelion" "Medved's Crest of the Circle" "Vorana's Crest of the Scythe" "Uhtred's Crest of the Chalice" "Olroth's Crest of the Sun" "Cryptic Key"
   PlayEffect Purple
   MinimapIcon 1 Purple Circle
   SetTextColor 79 0 122 255
@@ -78,6 +78,13 @@ Class == "Stackable Currency"
   SetBorderColor 79 0 122 255
   SetFontSize 37
   PlayAlertSound 6 300
+
+Show
+  StackSize >= 1000
+  BaseType == "Gold"
+  SetTextColor 255 255 0 255
+  PlayEffect Yellow
+  MinimapIcon 1 Yellow Cross
 
 Show # Gold Stack
   Class == "Stackable Currency"
